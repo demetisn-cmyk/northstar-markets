@@ -1,174 +1,174 @@
 {
   "mode": "live",
-  "marketState": "REGULAR",
+  "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-09T18:01:59.909Z",
+  "updatedAt": "2026-12-10T07:33:26.605Z",
   "quotes": {
     "^GSPC": {
-      "price": 7239.72,
-      "change": -0.2392146703632821,
-      "time": 1796839318,
+      "price": 7258.07,
+      "change": 0.013641850441221286,
+      "time": 1796853162,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^IXIC": {
-      "price": 23981.287,
-      "change": -0.1865387668954219,
-      "time": 1796839316,
+      "price": 24063.383,
+      "change": 0.15515623526993688,
+      "time": 1796854559,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
-      "price": 26727.705,
-      "change": 0.13610388103993787,
-      "time": 1796839318,
+      "price": 26852.44,
+      "change": 0.6034270918281897,
+      "time": 1796854559,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AAPL": {
-      "price": 351.24,
-      "change": -0.7936732099985884,
-      "time": 1796839318,
+      "price": 352.27,
+      "change": -0.5027538483265159,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "MSFT": {
-      "price": 458.563,
-      "change": -3.841008220097301,
-      "time": 1796839318,
+      "price": 457.89,
+      "change": -3.982133870156016,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NVDA": {
-      "price": 132.2,
-      "change": 1.801940551362987,
-      "time": 1796839318,
+      "price": 132.82,
+      "change": 2.2793777914677187,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMZN": {
-      "price": 258.805,
-      "change": -0.24091277030412828,
-      "time": 1796839319,
+      "price": 257.55,
+      "change": -0.7246656130748161,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "GOOGL": {
-      "price": 280.46,
-      "change": -1.4373572307151754,
-      "time": 1796839318,
+      "price": 282.54,
+      "change": -0.7063784923563489,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "META": {
-      "price": 647.11,
-      "change": -2.0450485907178093,
-      "time": 1796839317,
+      "price": 651.17,
+      "change": -1.4304744028337086,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "BRK-B": {
-      "price": 572.335,
-      "change": -0.872057779240343,
-      "time": 1796839316,
+      "price": 571.49,
+      "change": -1.0184110708904162,
+      "time": 1796850002,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AVGO": {
-      "price": 312.74,
-      "change": 0.22433021407511491,
-      "time": 1796839317,
+      "price": 316.37,
+      "change": 1.3876426099217998,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "TSLA": {
-      "price": 355.635,
-      "change": -2.485604606525911,
-      "time": 1796839318,
+      "price": 349.02,
+      "change": -4.299424184261039,
+      "time": 1796850000,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "JPM": {
-      "price": 312.62,
-      "change": 0.3498860462876872,
-      "time": 1796839316,
+      "price": 312.69,
+      "change": 0.3723557923795542,
+      "time": 1796850002,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "WMT": {
-      "price": 125.08,
-      "change": -0.9737946322539814,
-      "time": 1796839316,
+      "price": 126.22,
+      "change": -0.07125326577468404,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "LLY": {
-      "price": 1415.38,
-      "change": -0.6123165508040026,
-      "time": 1796839316,
+      "price": 1407.69,
+      "change": -1.1523067200336954,
+      "time": 1796850214,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "ORCL": {
-      "price": 98.89,
-      "change": 1.7596213212595118,
-      "time": 1796839317,
+      "price": 99.35,
+      "change": 2.2329697468614813,
+      "time": 1796850264,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NFLX": {
-      "price": 59.735,
-      "change": 0.46249579549276587,
-      "time": 1796839317,
+      "price": 59.94,
+      "change": 0.8072653884964629,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "V": {
-      "price": 439.35,
-      "change": 0.4297437538574063,
-      "time": 1796839314,
+      "price": 439.72,
+      "change": 0.5143209820101949,
+      "time": 1796850002,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "COST": {
-      "price": 1082.06,
-      "change": -0.3499530326193022,
-      "time": 1796839316,
+      "price": 1081.25,
+      "change": -0.42454828430920194,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "XOM": {
-      "price": 163.27,
-      "change": 0.3256728524026061,
-      "time": 1796839317,
+      "price": 163.31,
+      "change": 0.3502519356027978,
+      "time": 1796850162,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMD": {
-      "price": 433.79,
-      "change": 3.5397173954554235,
-      "time": 1796839318,
+      "price": 437.85,
+      "change": 4.508783654764189,
+      "time": 1796850001,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "CRM": {
-      "price": 177.34,
-      "change": -3.293707056385643,
-      "time": 1796839310,
+      "price": 174.77,
+      "change": -4.695168502562976,
+      "time": 1796850002,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "PLTR": {
-      "price": 186.835,
-      "change": 1.309510899034823,
-      "time": 1796839312,
+      "price": 188.41,
+      "change": 2.163539746231433,
+      "time": 1796850000,
       "currency": "USD",
       "marketState": "UNKNOWN"
     }
   },
   "pulse": {
-    "marketState": "REGULAR",
-    "headline": "Μικτή / κοντά στο μηδέν εικόνα στην τελευταία διαθέσιμη συνεδρία. S&P 500 -0.24% · NASDAQ Composite -0.19% · NASDAQ 100 +0.14%.",
+    "marketState": "CLOSED",
+    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 +0.01% · NASDAQ Composite +0.16% · NASDAQ 100 +0.60%.",
     "breadth": "9 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
     "advancers": 9,
     "decliners": 11,
@@ -176,295 +176,777 @@
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "change": -0.2392146703632821,
-        "price": 7239.72,
-        "time": 1796839318
+        "change": 0.013641850441221286,
+        "price": 7258.07,
+        "time": 1796853162
       },
       {
         "symbol": "^IXIC",
         "name": "NASDAQ Composite",
-        "change": -0.1865387668954219,
-        "price": 23981.287,
-        "time": 1796839316
+        "change": 0.15515623526993688,
+        "price": 24063.383,
+        "time": 1796854559
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
-        "change": 0.13610388103993787,
-        "price": 26727.705,
-        "time": 1796839318
+        "change": 0.6034270918281897,
+        "price": 26852.44,
+        "time": 1796854559
       }
     ],
     "leaders": [
       {
         "symbol": "AMD",
         "name": "AMD",
-        "change": 3.5397173954554235,
+        "change": 4.508783654764189,
         "sector": "chips"
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
-        "change": 1.801940551362987,
+        "change": 2.2793777914677187,
         "sector": "chips"
       },
       {
         "symbol": "ORCL",
         "name": "Oracle",
-        "change": 1.7596213212595118,
+        "change": 2.2329697468614813,
         "sector": "technology"
       }
     ],
     "laggards": [
       {
-        "symbol": "MSFT",
-        "name": "Microsoft",
-        "change": -3.841008220097301,
-        "sector": "technology"
-      },
-      {
         "symbol": "CRM",
         "name": "Salesforce",
-        "change": -3.293707056385643,
+        "change": -4.695168502562976,
         "sector": "technology"
       },
       {
         "symbol": "TSLA",
         "name": "Tesla",
-        "change": -2.485604606525911,
+        "change": -4.299424184261039,
         "sector": "consumer"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "change": -3.982133870156016,
+        "sector": "technology"
       }
     ],
     "strongestNews": [
       {
-        "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-        "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-        "source": "Yahoo News Singapore",
+        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "source": "Reuters",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-09T09:44:28.000Z"
+        "publishedAt": "2026-12-10T05:19:07.000Z"
+      },
+      {
+        "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+        "source": "Bloomberg",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-10T04:38:00.000Z"
+      },
+      {
+        "title": "Here is how the latest rate hike will impact your money - Reuters",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+        "source": "Reuters",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-10T04:28:47.000Z"
       }
     ],
-    "asOf": 1796839318
+    "asOf": 1796854559
   },
   "moves": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "change": -0.2392146703632821,
-      "price": 7239.72,
-      "intradayMove": -0.2392146703632821,
-      "movement": "S&P 500: πτωτική μεταβολή 0.24% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "change": 0.013641850441221286,
+      "price": 7258.07,
+      "intradayMove": 0.013641850441221286,
+      "movement": "S&P 500: ανοδική μεταβολή 0.01% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
+      "articles": [
+        {
+          "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "publishedAt": "2026-12-10T01:16:36.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 73,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+          "publishedAt": "2026-12-09T21:38:24.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 61,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+          "publishedAt": "2026-12-09T13:13:35.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 51,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        }
+      ],
+      "updatedAt": "2026-12-10T07:33:26.603Z"
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "change": -0.1865387668954219,
-      "price": 23981.287,
-      "intradayMove": -0.1865387668954219,
-      "movement": "NASDAQ Composite: πτωτική μεταβολή 0.19% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "change": 0.15515623526993688,
+      "price": 24063.383,
+      "intradayMove": 0.15515623526993688,
+      "movement": "NASDAQ Composite: ανοδική μεταβολή 0.16% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
+      "articles": [
+        {
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "publishedAt": "2026-12-10T01:16:36.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 73,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-10T07:33:26.604Z"
     },
     {
       "symbol": "^NDX",
       "name": "NASDAQ 100",
-      "change": 0.13610388103993787,
-      "price": 26727.705,
-      "intradayMove": 0.13610388103993787,
-      "movement": "NASDAQ 100: ανοδική μεταβολή 0.14% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
-      "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "change": -3.841008220097301,
-      "price": 458.563,
-      "intradayMove": -3.841008220097301,
-      "movement": "Microsoft: πτωτική μεταβολή 3.84% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια. Η μεταβολή είναι 3.98 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 0.6034270918281897,
+      "price": 26852.44,
+      "intradayMove": 0.6034270918281897,
+      "movement": "NASDAQ 100: ανοδική μεταβολή 0.60% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-          "publishedAt": "2026-12-09T09:44:28.000Z",
-          "domain": "sg.news.yahoo.com",
-          "source": "Yahoo News Singapore",
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
           "description": "",
-          "category": "politics",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo News Singapore",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-              "domain": "sg.news.yahoo.com"
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
             }
           ],
-          "importance": 62,
-          "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "publishedAt": "2026-12-10T01:16:36.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 73,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "change": 3.5397173954554235,
-      "price": 433.79,
-      "intradayMove": 3.5397173954554235,
-      "movement": "AMD: ανοδική μεταβολή 3.54% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια. Η μεταβολή είναι 3.40 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-          "publishedAt": "2026-12-09T09:44:28.000Z",
-          "domain": "sg.news.yahoo.com",
-          "source": "Yahoo News Singapore",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Yahoo News Singapore",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-              "domain": "sg.news.yahoo.com"
-            }
-          ],
-          "importance": 62,
-          "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
+      "updatedAt": "2026-12-10T07:33:26.604Z"
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
-      "change": -3.293707056385643,
-      "price": 177.34,
-      "intradayMove": -3.293707056385643,
-      "movement": "Salesforce: πτωτική μεταβολή 3.29% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια. Η μεταβολή είναι 3.43 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -4.695168502562976,
+      "price": 174.77,
+      "intradayMove": -4.695168502562976,
+      "movement": "Salesforce: πτωτική μεταβολή 4.70% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 5.30 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-          "publishedAt": "2026-12-09T09:44:28.000Z",
-          "domain": "sg.news.yahoo.com",
-          "source": "Yahoo News Singapore",
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
           "description": "",
-          "category": "politics",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo News Singapore",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-              "domain": "sg.news.yahoo.com"
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
             }
           ],
-          "importance": 62,
-          "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Here is how the latest rate hike will impact your money - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+          "publishedAt": "2026-12-10T04:28:47.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 76,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
+      "updatedAt": "2026-12-10T07:33:26.604Z"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "change": 4.508783654764189,
+      "price": 437.85,
+      "intradayMove": 4.508783654764189,
+      "movement": "AMD: ανοδική μεταβολή 4.51% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή είναι 3.91 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "AMD Takes Over NVIDIA In Revenue Even With Lower Sales, While The RX 9070 XT Remains The Most Popular Card On Amazon US - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oREJiRjNaeEJ0OGpfa0hjRWo4MWMyOUF3OGNnYVNqMVBKSEZCLTFwaFdJWTFmaGxoOGlKWTh0N1RoLVE0cnM1eDk1dHhKc1NXSlNUWndrd2E2NUYzMlE2dlJhMTJXeURJRWZZSmN6M0ZqOV92RVB2aHUxWEl2d9IBgwFBVV95cUxOWjlPazl0dnlFb1N1TnAwQ0Y5a20tSFZjUnBzdHkzTUxwVFVuZmszelJldWtCZkN6NWhqdVdIMWF5aGJsemhTcVJ2dmJVS0FaaGVrOUF3TzJvQXRZdG1Xa2RTNEVCcGFqLWpIeXNkOFdrOEVoYlhYWDd3eXMyZnpNX2d1UQ?oc=5",
+          "publishedAt": "2026-12-09T12:44:16.000Z",
+          "domain": "wccftech.com",
+          "source": "Wccftech",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Wccftech",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oREJiRjNaeEJ0OGpfa0hjRWo4MWMyOUF3OGNnYVNqMVBKSEZCLTFwaFdJWTFmaGxoOGlKWTh0N1RoLVE0cnM1eDk1dHhKc1NXSlNUWndrd2E2NUYzMlE2dlJhMTJXeURJRWZZSmN6M0ZqOV92RVB2aHUxWEl2d9IBgwFBVV95cUxOWjlPazl0dnlFb1N1TnAwQ0Y5a20tSFZjUnBzdHkzTUxwVFVuZmszelJldWtCZkN6NWhqdVdIMWF5aGJsemhTcVJ2dmJVS0FaaGVrOUF3TzJvQXRZdG1Xa2RTNEVCcGFqLWpIeXNkOFdrOEVoYlhYWDd3eXMyZnpNX2d1UQ?oc=5",
+              "domain": "wccftech.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-10T07:33:26.604Z"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "change": -2.485604606525911,
-      "price": 355.635,
-      "intradayMove": -2.485604606525911,
-      "movement": "Tesla: πτωτική μεταβολή 2.49% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 2.25 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
-      "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
-    },
-    {
-      "symbol": "META",
-      "name": "Meta",
-      "change": -2.0450485907178093,
-      "price": 647.11,
-      "intradayMove": -2.0450485907178093,
-      "movement": "Meta: πτωτική μεταβολή 2.05% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια. Η μεταβολή είναι 2.18 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -4.299424184261039,
+      "price": 349.02,
+      "intradayMove": -4.299424184261039,
+      "movement": "Tesla: πτωτική μεταβολή 4.30% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 4.31 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-          "publishedAt": "2026-12-09T09:44:28.000Z",
-          "domain": "sg.news.yahoo.com",
-          "source": "Yahoo News Singapore",
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
           "description": "",
-          "category": "politics",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo News Singapore",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-              "domain": "sg.news.yahoo.com"
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
             }
           ],
-          "importance": 62,
-          "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Here is how the latest rate hike will impact your money - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+          "publishedAt": "2026-12-10T04:28:47.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 76,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-09T18:01:59.908Z"
+      "updatedAt": "2026-12-10T07:33:26.604Z"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "change": -3.982133870156016,
+      "price": 457.89,
+      "intradayMove": -3.982133870156016,
+      "movement": "Microsoft: πτωτική μεταβολή 3.98% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 4.59 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Here is how the latest rate hike will impact your money - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+          "publishedAt": "2026-12-10T04:28:47.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 76,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-10T07:33:26.604Z"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "change": 1.801940551362987,
-      "price": 132.2,
-      "intradayMove": 1.801940551362987,
-      "movement": "NVIDIA: ανοδική μεταβολή 1.80% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια. Η μεταβολή είναι 1.67 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 2.2793777914677187,
+      "price": 132.82,
+      "intradayMove": 2.2793777914677187,
+      "movement": "NVIDIA: ανοδική μεταβολή 2.28% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή είναι 1.68 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-          "publishedAt": "2026-12-09T09:44:28.000Z",
-          "domain": "sg.news.yahoo.com",
-          "source": "Yahoo News Singapore",
+          "title": "AMD Takes Over NVIDIA In Revenue Even With Lower Sales, While The RX 9070 XT Remains The Most Popular Card On Amazon US - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oREJiRjNaeEJ0OGpfa0hjRWo4MWMyOUF3OGNnYVNqMVBKSEZCLTFwaFdJWTFmaGxoOGlKWTh0N1RoLVE0cnM1eDk1dHhKc1NXSlNUWndrd2E2NUYzMlE2dlJhMTJXeURJRWZZSmN6M0ZqOV92RVB2aHUxWEl2d9IBgwFBVV95cUxOWjlPazl0dnlFb1N1TnAwQ0Y5a20tSFZjUnBzdHkzTUxwVFVuZmszelJldWtCZkN6NWhqdVdIMWF5aGJsemhTcVJ2dmJVS0FaaGVrOUF3TzJvQXRZdG1Xa2RTNEVCcGFqLWpIeXNkOFdrOEVoYlhYWDd3eXMyZnpNX2d1UQ?oc=5",
+          "publishedAt": "2026-12-09T12:44:16.000Z",
+          "domain": "wccftech.com",
+          "source": "Wccftech",
           "description": "",
-          "category": "politics",
+          "category": "company",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo News Singapore",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KT3ZNbE1nbk1aN1JYQUdudHB6bkh2SHUtQlNiXzBCMG5CV3VSUXRQaUJqZFhpb3NVTWdkWENOY2NpUEJUOVBUbTNVaDlEdV96OF8zUEVuU2FaMHhXc0dtc29rd1N2NVVwLWxVejhtLWdRdTZHWjc0?oc=5",
-              "domain": "sg.news.yahoo.com"
+              "name": "Wccftech",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oREJiRjNaeEJ0OGpfa0hjRWo4MWMyOUF3OGNnYVNqMVBKSEZCLTFwaFdJWTFmaGxoOGlKWTh0N1RoLVE0cnM1eDk1dHhKc1NXSlNUWndrd2E2NUYzMlE2dlJhMTJXeURJRWZZSmN6M0ZqOV92RVB2aHUxWEl2d9IBgwFBVV95cUxOWjlPazl0dnlFb1N1TnAwQ0Y5a20tSFZjUnBzdHkzTUxwVFVuZmszelJldWtCZkN6NWhqdVdIMWF5aGJsemhTcVJ2dmJVS0FaaGVrOUF3TzJvQXRZdG1Xa2RTNEVCcGFqLWpIeXNkOFdrOEVoYlhYWDd3eXMyZnpNX2d1UQ?oc=5",
+              "domain": "wccftech.com"
             }
           ],
-          "importance": 62,
-          "whyItMatters": "Δημιουργεί ρυθμιστικό ή νομικό ενδεχόμενο που μπορεί να επηρεάσει κόστος, λειτουργία ή πρόσβαση στην αγορά. Η διαδικασία και το τελικό αποτέλεσμα παραμένουν αβέβαια.",
+          "importance": 58,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEI4QURRbVhVQTYwQS1NVHFDX1Qxd0lmSW5BZXJCOTJmcXVMZVlIcDc4akVyZGpFVHotRE1lcEVBUlc3OE9GWXJqVkVfWklrd3dyZjg2N2JhMlRsTUVBWkJyNTc1d3UxQWh3Z0dmbl9SOFNfdl9iZ09iZ2h1UFhOeU4xLVBmaFM2RmF2ZDUzRjVwRlZsLUJhc3pnel9kTGVfMEYwLS11R0xlc05DdFc5Ymo1UGU3dEN2VWZVTmNxWmU?oc=5",
+          "publishedAt": "2026-12-09T15:40:05.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEI4QURRbVhVQTYwQS1NVHFDX1Qxd0lmSW5BZXJCOTJmcXVMZVlIcDc4akVyZGpFVHotRE1lcEVBUlc3OE9GWXJqVkVfWklrd3dyZjg2N2JhMlRsTUVBWkJyNTc1d3UxQWh3Z0dmbl9SOFNfdl9iZ09iZ2h1UFhOeU4xLVBmaFM2RmF2ZDUzRjVwRlZsLUJhc3pnel9kTGVfMEYwLS11R0xlc05DdFc5Ymo1UGU3dEN2VWZVTmNxWmU?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 54,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-09T18:01:59.909Z"
+      "updatedAt": "2026-12-10T07:33:26.604Z"
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "change": 2.2329697468614813,
+      "price": 99.35,
+      "intradayMove": 2.2329697468614813,
+      "movement": "Oracle: ανοδική μεταβολή 2.23% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.63 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "publishedAt": "2026-12-10T05:19:07.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+          "publishedAt": "2026-12-10T04:38:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Here is how the latest rate hike will impact your money - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+          "publishedAt": "2026-12-10T04:28:47.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 76,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-10T07:33:26.605Z"
     }
   ]
 }
