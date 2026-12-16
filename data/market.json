@@ -1,238 +1,238 @@
 {
   "mode": "live",
-  "marketState": "CLOSED",
+  "marketState": "REGULAR",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-16T04:53:07.808Z",
+  "updatedAt": "2026-12-16T15:47:43.627Z",
   "quotes": {
     "^GSPC": {
-      "price": 6893.46,
-      "change": -1.3045881069441525,
-      "time": 1797370499,
+      "price": 6913,
+      "change": 0.2834570738061868,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^IXIC": {
-      "price": 23106.428,
-      "change": -0.8680087949804263,
-      "time": 1797372959,
+      "price": 23203.613,
+      "change": 0.42059724679211047,
+      "time": 1797436060,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
-      "price": 25728.479,
-      "change": -0.8598727709974351,
-      "time": 1797372959,
+      "price": 25976.152,
+      "change": 0.9626414371405277,
+      "time": 1797436058,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AAPL": {
-      "price": 327.68,
-      "change": -1.4999849700904828,
-      "time": 1797368401,
+      "price": 324.62,
+      "change": -0.9338378906250007,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "MSFT": {
-      "price": 422.28,
-      "change": -1.380228403278924,
-      "time": 1797368401,
+      "price": 419.6,
+      "change": -0.6346499952637942,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NVDA": {
-      "price": 119.22,
-      "change": -3.55929461252225,
-      "time": 1797368400,
+      "price": 120.001,
+      "change": 0.6550914276128216,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMZN": {
-      "price": 250.87,
-      "change": -0.9515161086544522,
-      "time": 1797368401,
+      "price": 246.72,
+      "change": -1.6542432335472579,
+      "time": 1797436056,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "GOOGL": {
-      "price": 262.57,
-      "change": -1.5079335308901243,
-      "time": 1797368401,
+      "price": 260.23,
+      "change": -0.8911909205164242,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "META": {
-      "price": 657.72,
-      "change": -0.21543222987528585,
-      "time": 1797368401,
+      "price": 665.22,
+      "change": 1.1403028644407955,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "BRK-B": {
-      "price": 554.25,
-      "change": -1.2700844347857059,
-      "time": 1797368483,
+      "price": 555.285,
+      "change": 0.18673883626521753,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AVGO": {
-      "price": 349.95,
-      "change": 0.5256807997242284,
-      "time": 1797368401,
+      "price": 359.31,
+      "change": 2.674667809687102,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "TSLA": {
-      "price": 366.18,
-      "change": 0.9956698016934699,
-      "time": 1797368400,
+      "price": 363.193,
+      "change": -0.8157190452782848,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "JPM": {
-      "price": 290.41,
-      "change": -1.2513176238566257,
-      "time": 1797368402,
+      "price": 289.83,
+      "change": -0.19971764057712918,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "WMT": {
-      "price": 120.36,
-      "change": -1.8270799347471411,
-      "time": 1797368400,
+      "price": 119.75,
+      "change": -0.5068128946493847,
+      "time": 1797436051,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "LLY": {
-      "price": 1347.48,
-      "change": -1.1640444493343522,
-      "time": 1797368567,
+      "price": 1336.559,
+      "change": -0.8104758512185746,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "ORCL": {
-      "price": 108.32,
-      "change": 9.858012170385395,
-      "time": 1797368649,
+      "price": 110.11,
+      "change": 1.6525110782865642,
+      "time": 1797436062,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NFLX": {
-      "price": 58.57,
-      "change": -1.413903383268804,
-      "time": 1797368401,
+      "price": 58.825,
+      "change": 0.435376472596897,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "V": {
-      "price": 417.06,
-      "change": -2.7129160932142096,
-      "time": 1797368403,
+      "price": 418.965,
+      "change": 0.45676881024312393,
+      "time": 1797436057,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "COST": {
-      "price": 1011.81,
-      "change": -2.3877054873813384,
-      "time": 1797368401,
+      "price": 1011.68,
+      "change": -0.012848262025478643,
+      "time": 1797436056,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "XOM": {
-      "price": 146.63,
-      "change": -3.041724525557095,
-      "time": 1797368488,
+      "price": 145.94,
+      "change": -0.4705721885016693,
+      "time": 1797436059,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMD": {
-      "price": 415.79,
-      "change": 1.784577723378218,
-      "time": 1797368401,
+      "price": 440.6,
+      "change": 5.966954472209529,
+      "time": 1797436063,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "CRM": {
-      "price": 161.1,
-      "change": -2.0668693009118577,
-      "time": 1797368403,
+      "price": 153.995,
+      "change": -4.410304158907505,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "PLTR": {
-      "price": 177.96,
-      "change": 1.176871908579238,
-      "time": 1797368401,
+      "price": 180.555,
+      "change": 1.4581928523263648,
+      "time": 1797436061,
       "currency": "USD",
       "marketState": "UNKNOWN"
     }
   },
   "pulse": {
-    "marketState": "CLOSED",
-    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 -1.30% · NASDAQ Composite -0.87% · NASDAQ 100 -0.86%.",
-    "breadth": "5 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
-    "advancers": 5,
-    "decliners": 15,
+    "marketState": "REGULAR",
+    "headline": "Ανοδική εικόνα στην τελευταία διαθέσιμη συνεδρία. S&P 500 +0.28% · NASDAQ Composite +0.42% · NASDAQ 100 +0.96%.",
+    "breadth": "9 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
+    "advancers": 9,
+    "decliners": 11,
     "indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "change": -1.3045881069441525,
-        "price": 6893.46,
-        "time": 1797370499
+        "change": 0.2834570738061868,
+        "price": 6913,
+        "time": 1797436062
       },
       {
         "symbol": "^IXIC",
         "name": "NASDAQ Composite",
-        "change": -0.8680087949804263,
-        "price": 23106.428,
-        "time": 1797372959
+        "change": 0.42059724679211047,
+        "price": 23203.613,
+        "time": 1797436060
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
-        "change": -0.8598727709974351,
-        "price": 25728.479,
-        "time": 1797372959
+        "change": 0.9626414371405277,
+        "price": 25976.152,
+        "time": 1797436058
       }
     ],
     "leaders": [
       {
-        "symbol": "ORCL",
-        "name": "Oracle",
-        "change": 9.858012170385395,
-        "sector": "technology"
-      },
-      {
         "symbol": "AMD",
         "name": "AMD",
-        "change": 1.784577723378218,
+        "change": 5.966954472209529,
         "sector": "chips"
       },
       {
-        "symbol": "PLTR",
-        "name": "Palantir",
-        "change": 1.176871908579238,
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "change": 2.674667809687102,
+        "sector": "chips"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": 1.6525110782865642,
         "sector": "technology"
       }
     ],
     "laggards": [
       {
-        "symbol": "NVDA",
-        "name": "NVIDIA",
-        "change": -3.55929461252225,
-        "sector": "chips"
+        "symbol": "CRM",
+        "name": "Salesforce",
+        "change": -4.410304158907505,
+        "sector": "technology"
       },
       {
-        "symbol": "XOM",
-        "name": "Exxon",
-        "change": -3.041724525557095,
-        "sector": "energy"
+        "symbol": "AMZN",
+        "name": "Amazon",
+        "change": -1.6542432335472579,
+        "sector": "technology"
       },
       {
-        "symbol": "V",
-        "name": "Visa",
-        "change": -2.7129160932142096,
-        "sector": "finance"
+        "symbol": "AAPL",
+        "name": "Apple",
+        "change": -0.9338378906250007,
+        "sector": "technology"
       }
     ],
     "strongestNews": [
@@ -245,277 +245,49 @@
         "publishedAt": "2026-12-15T20:25:46.000Z"
       },
       {
-        "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-        "source": "Bloomberg",
+        "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+        "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+        "source": "Bloomberg.com",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-16T04:42:00.000Z"
+        "publishedAt": "2026-12-16T15:10:45.000Z"
       },
       {
-        "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-        "source": "Bloomberg",
+        "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
+        "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+        "source": "Reuters",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-16T02:45:00.000Z"
+        "publishedAt": "2026-12-16T13:41:41.000Z"
       }
     ],
-    "asOf": 1797372959
+    "asOf": 1797436062
   },
   "moves": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "change": -1.3045881069441525,
-      "price": 6893.46,
-      "intradayMove": -1.3045881069441525,
-      "movement": "S&P 500: πτωτική μεταβολή 1.30% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 0.2834570738061868,
+      "price": 6913,
+      "intradayMove": 0.2834570738061868,
+      "movement": "S&P 500: ανοδική μεταβολή 0.28% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
-          "publishedAt": "2026-12-15T12:01:15.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
+          "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
+          "publishedAt": "2026-12-16T13:12:47.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 61,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
-          "confidence": "Χαμηλή",
-          "directMatch": true
-        },
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.806Z"
-    },
-    {
-      "symbol": "^IXIC",
-      "name": "NASDAQ Composite",
-      "change": -0.8680087949804263,
-      "price": 23106.428,
-      "intradayMove": -0.8680087949804263,
-      "movement": "NASDAQ Composite: πτωτική μεταβολή 0.87% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Global Markets- Stocks rally in Asia, unrocked by US tariffs - DD News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlPNnpsMDBoRzN1OEczaU5saHZhNUtVVjZ2TXYwRXItMUZlQVdNOXMzZDREX3RPaS1Ec2VpQ0QwWWJjaVVBWXZpdXc5bGxOQjBqbmlqRmJPQUJIeGI5cFFzOWhrblc4ZExJSmtRNUh3SWlUMTR6Y0c1OUVaa3RUdEFBbV9RYlIyTGZ4Mg?oc=5",
-          "publishedAt": "2026-12-15T18:05:10.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlPNnpsMDBoRzN1OEczaU5saHZhNUtVVjZ2TXYwRXItMUZlQVdNOXMzZDREX3RPaS1Ec2VpQ0QwWWJjaVVBWXZpdXc5bGxOQjBqbmlqRmJPQUJIeGI5cFFzOWhrblc4ZExJSmtRNUh3SWlUMTR6Y0c1OUVaa3RUdEFBbV9RYlIyTGZ4Mg?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 76,
-          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.806Z"
-    },
-    {
-      "symbol": "^NDX",
-      "name": "NASDAQ 100",
-      "change": -0.8598727709974351,
-      "price": 25728.479,
-      "intradayMove": -0.8598727709974351,
-      "movement": "NASDAQ 100: πτωτική μεταβολή 0.86% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Global Markets- Stocks rally in Asia, unrocked by US tariffs - DD News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlPNnpsMDBoRzN1OEczaU5saHZhNUtVVjZ2TXYwRXItMUZlQVdNOXMzZDREX3RPaS1Ec2VpQ0QwWWJjaVVBWXZpdXc5bGxOQjBqbmlqRmJPQUJIeGI5cFFzOWhrblc4ZExJSmtRNUh3SWlUMTR6Y0c1OUVaa3RUdEFBbV9RYlIyTGZ4Mg?oc=5",
-          "publishedAt": "2026-12-15T18:05:10.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlPNnpsMDBoRzN1OEczaU5saHZhNUtVVjZ2TXYwRXItMUZlQVdNOXMzZDREX3RPaS1Ec2VpQ0QwWWJjaVVBWXZpdXc5bGxOQjBqbmlqRmJPQUJIeGI5cFFzOWhrblc4ZExJSmtRNUh3SWlUMTR6Y0c1OUVaa3RUdEFBbV9RYlIyTGZ4Mg?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 76,
-          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.806Z"
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "change": 9.858012170385395,
-      "price": 108.32,
-      "intradayMove": 9.858012170385395,
-      "movement": "Oracle: ανοδική μεταβολή 9.86% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 10.72 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0lYQ2w4UVNmVEQ0Z0lnaGpnTGZycmo2YXhZNUxPVTY1YUNHTkVySkRPcTBQcE5Rd18tbFoyNHQzc1dScWJnT0tVZjh6T01BUUJTS0FLanh6WGZmNHRfM3JmQjRKMWlUNEd4TjBRSk1mS25pVWR1WHJkQWJSWUhVcW9QRkgxd2RzMnRKa3luRmN2cHlid1U0U3VxX1VfaERaYUNmbXM5T29kcWdQUmZSVHAwX0h0Zw?oc=5",
-          "publishedAt": "2026-12-15T22:38:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0lYQ2w4UVNmVEQ0Z0lnaGpnTGZycmo2YXhZNUxPVTY1YUNHTkVySkRPcTBQcE5Rd18tbFoyNHQzc1dScWJnT0tVZjh6T01BUUJTS0FLanh6WGZmNHRfM3JmQjRKMWlUNEd4TjBRSk1mS25pVWR1WHJkQWJSWUhVcW9QRkgxd2RzMnRKa3luRmN2cHlid1U0U3VxX1VfaERaYUNmbXM5T29kcWdQUmZSVHAwX0h0Zw?oc=5",
-              "domain": "nasdaq.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
           "importance": 69,
@@ -524,182 +296,258 @@
           "directMatch": true
         },
         {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
-          "publishedAt": "2026-12-15T14:44:18.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "technology",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
-              "domain": "finance.yahoo.com"
-            }
-          ],
-          "importance": 56,
-          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
-          "confidence": "Χαμηλή",
-          "directMatch": true
-        },
-        {
-          "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
-          "publishedAt": "2026-12-15T10:02:15.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
-              "domain": "finance.yahoo.com"
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+              "domain": "bloomberg.com"
             }
           ],
-          "importance": 50,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
-          "directMatch": true
+          "directMatch": false
+        },
+        {
+          "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+          "publishedAt": "2026-12-16T13:41:41.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-16T04:53:07.807Z"
+      "updatedAt": "2026-12-16T15:47:43.626Z"
     },
     {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "change": -3.55929461252225,
-      "price": 119.22,
-      "intradayMove": -3.55929461252225,
-      "movement": "NVIDIA: πτωτική μεταβολή 3.56% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 2.70 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "change": 0.42059724679211047,
+      "price": 23203.613,
+      "intradayMove": 0.42059724679211047,
+      "movement": "NASDAQ Composite: ανοδική μεταβολή 0.42% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
-          "publishedAt": "2026-12-15T22:11:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
-              "domain": "nasdaq.com"
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+              "domain": "bloomberg.com"
             }
           ],
-          "importance": 68,
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+          "publishedAt": "2026-12-16T13:41:41.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+          "publishedAt": "2026-12-16T13:06:00.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-16T15:47:43.626Z"
+    },
+    {
+      "symbol": "^NDX",
+      "name": "NASDAQ 100",
+      "change": 0.9626414371405277,
+      "price": 25976.152,
+      "intradayMove": 0.9626414371405277,
+      "movement": "NASDAQ 100: ανοδική μεταβολή 0.96% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+          "publishedAt": "2026-12-16T13:41:41.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+          "publishedAt": "2026-12-16T13:06:00.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-16T15:47:43.626Z"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "change": 5.966954472209529,
+      "price": 440.6,
+      "intradayMove": 5.966954472209529,
+      "movement": "AMD: ανοδική μεταβολή 5.97% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 5.00 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5",
+          "publishedAt": "2026-12-15T22:11:35.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 52,
           "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
           "confidence": "Χαμηλή",
           "directMatch": true
         },
         {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
           "domain": "bloomberg.com",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
               "domain": "bloomberg.com"
             }
           ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.807Z"
-    },
-    {
-      "symbol": "XOM",
-      "name": "Exxon",
-      "change": -3.041724525557095,
-      "price": 146.63,
-      "intradayMove": -3.041724525557095,
-      "movement": "Exxon: πτωτική μεταβολή 3.04% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.74 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-          "publishedAt": "2026-12-15T23:55:11.000Z",
+          "title": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+          "publishedAt": "2026-12-16T13:06:00.000Z",
           "domain": "reuters.com",
           "source": "Reuters",
           "description": "",
@@ -708,226 +556,53 @@
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
               "domain": "reuters.com"
             }
           ],
-          "importance": 74,
+          "importance": 77,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-16T04:53:07.807Z"
-    },
-    {
-      "symbol": "V",
-      "name": "Visa",
-      "change": -2.7129160932142096,
-      "price": 417.06,
-      "intradayMove": -2.7129160932142096,
-      "movement": "Visa: πτωτική μεταβολή 2.71% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.41 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-          "publishedAt": "2026-12-15T23:55:11.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 74,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.808Z"
-    },
-    {
-      "symbol": "COST",
-      "name": "Costco",
-      "change": -2.3877054873813384,
-      "price": 1011.81,
-      "intradayMove": -2.3877054873813384,
-      "movement": "Costco: πτωτική μεταβολή 2.39% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα. Η μεταβολή είναι 1.08 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "President Trump Signs Trade Deals With Vietnam and India - The White House (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGEzSnFna1dmbUY5LTJwWVJyclpFaVp2YXoyTW5vSk1TQTl6OWFhb094bzk0NG1kUDBESTh3NkxycFV3bUpmV2ZqVGdkcmZkTHRSWmc3d1FqUzh1SmUzN19iYTFhaGN0b25xMFVwWHZWd3BxbjZtWUlubHliSnJDa2RUWXpZbXdoM1hIbW90QlBjOFlFd2c?oc=5",
-          "publishedAt": "2026-12-15T20:25:46.000Z",
-          "domain": "whitehouse.gov",
-          "source": "The White House (.gov)",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The White House (.gov)",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGEzSnFna1dmbUY5LTJwWVJyclpFaVp2YXoyTW5vSk1TQTl6OWFhb094bzk0NG1kUDBESTh3NkxycFV3bUpmV2ZqVGdkcmZkTHRSWmc3d1FqUzh1SmUzN19iYTFhaGN0b25xMFVwWHZWd3BxbjZtWUlubHliSnJDa2RUWXpZbXdoM1hIbW90QlBjOFlFd2c?oc=5",
-              "domain": "whitehouse.gov"
-            }
-          ],
-          "importance": 94,
-          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-16T04:53:07.808Z"
+      "updatedAt": "2026-12-16T15:47:43.627Z"
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
-      "change": -2.0668693009118577,
-      "price": 161.1,
-      "intradayMove": -2.0668693009118577,
-      "movement": "Salesforce: πτωτική μεταβολή 2.07% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.21 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -4.410304158907505,
+      "price": 153.995,
+      "intradayMove": -4.410304158907505,
+      "movement": "Salesforce: πτωτική μεταβολή 4.41% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 5.37 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-          "publishedAt": "2026-12-16T04:42:00.000Z",
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
           "domain": "bloomberg.com",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
               "domain": "bloomberg.com"
             }
           ],
-          "importance": 80,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "publishedAt": "2026-12-16T02:45:00.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-          "publishedAt": "2026-12-15T23:55:11.000Z",
+          "title": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+          "publishedAt": "2026-12-16T13:06:00.000Z",
           "domain": "reuters.com",
           "source": "Reuters",
           "description": "",
@@ -936,8 +611,29 @@
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
               "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+          "publishedAt": "2026-12-16T10:30:24.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+              "domain": "bloomberg.com"
             }
           ],
           "importance": 74,
@@ -946,7 +642,83 @@
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-16T04:53:07.808Z"
+      "updatedAt": "2026-12-16T15:47:43.627Z"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "change": 2.674667809687102,
+      "price": 359.31,
+      "intradayMove": 2.674667809687102,
+      "movement": "Broadcom: ανοδική μεταβολή 2.67% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 1.71 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5",
+          "publishedAt": "2026-12-15T22:11:35.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 52,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+          "publishedAt": "2026-12-16T15:10:45.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+          "publishedAt": "2026-12-16T13:06:00.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 77,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-16T15:47:43.627Z"
     }
   ]
 }
