@@ -1,174 +1,174 @@
 {
   "mode": "live",
-  "marketState": "REGULAR",
+  "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-18T20:05:06.825Z",
+  "updatedAt": "2026-12-18T23:38:53.234Z",
   "quotes": {
     "^GSPC": {
-      "price": 7303.87,
-      "change": 1.4905649890225874,
-      "time": 1797624305,
+      "price": 7301.33,
+      "change": 1.4552705444237495,
+      "time": 1797630032,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^IXIC": {
-      "price": 24835.031,
-      "change": 1.6988206800802728,
-      "time": 1797624303,
+      "price": 24888.18,
+      "change": 1.9164644841216576,
+      "time": 1797632159,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
-      "price": 27795.977,
-      "change": 1.4218704133484688,
-      "time": 1797624305,
+      "price": 27826.762,
+      "change": 1.5341986211562,
+      "time": 1797632159,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AAPL": {
-      "price": 337.83,
-      "change": 2.7682292458856708,
-      "time": 1797624304,
+      "price": 337.76,
+      "change": 2.7469351747634754,
+      "time": 1797627600,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "MSFT": {
-      "price": 453.07,
-      "change": 3.1580145719489994,
-      "time": 1797624304,
+      "price": 452.15,
+      "change": 2.9485428051001796,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NVDA": {
-      "price": 140.11,
-      "change": 1.6984829788778422,
-      "time": 1797624304,
+      "price": 141.22,
+      "change": 2.5041736227044993,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMZN": {
-      "price": 265.81,
-      "change": 2.4592375592645395,
-      "time": 1797624303,
+      "price": 264.38,
+      "change": 1.9080291408086916,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "GOOGL": {
-      "price": 282.97,
-      "change": 1.0895970277222105,
-      "time": 1797624303,
+      "price": 282.49,
+      "change": 0.9181194627036271,
+      "time": 1797627602,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "META": {
-      "price": 713.895,
-      "change": 1.4343563512361506,
-      "time": 1797624305,
+      "price": 712.46,
+      "change": 1.2304631997726745,
+      "time": 1797627600,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "BRK-B": {
-      "price": 575.72,
-      "change": 1.6060146129681308,
-      "time": 1797624303,
+      "price": 576.17,
+      "change": 1.685432918005004,
+      "time": 1797627714,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AVGO": {
-      "price": 390.71,
-      "change": 0.42668037527309294,
-      "time": 1797624304,
+      "price": 391.05,
+      "change": 0.5140727412928929,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "TSLA": {
-      "price": 388.82,
-      "change": 3.4013243624178977,
-      "time": 1797624304,
+      "price": 393.33,
+      "change": 4.600696752918654,
+      "time": 1797627600,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "JPM": {
-      "price": 305.16,
-      "change": 1.415752741774692,
-      "time": 1797624305,
+      "price": 304.23,
+      "change": 1.1066799601196549,
+      "time": 1797627603,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "WMT": {
-      "price": 121.684,
-      "change": 1.3020313020312961,
-      "time": 1797624301,
+      "price": 121.78,
+      "change": 1.3819513819513791,
+      "time": 1797627600,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "LLY": {
-      "price": 1316.54,
-      "change": -0.6384905660377386,
-      "time": 1797624303,
+      "price": 1315,
+      "change": -0.7547169811320755,
+      "time": 1797627840,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "ORCL": {
-      "price": 120.895,
-      "change": 0.7374385467877601,
-      "time": 1797624304,
+      "price": 120.46,
+      "change": 0.3749687526039402,
+      "time": 1797627890,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NFLX": {
-      "price": 61.735,
-      "change": 2.075066137566142,
-      "time": 1797624302,
+      "price": 61.53,
+      "change": 1.7361111111111183,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "V": {
-      "price": 429.45,
-      "change": 1.3714474553866496,
-      "time": 1797624304,
+      "price": 428.21,
+      "change": 1.0787461051836449,
+      "time": 1797627603,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "COST": {
-      "price": 1038.15,
-      "change": 1.809355692850843,
-      "time": 1797624290,
+      "price": 1041.02,
+      "change": 2.0908110228498513,
+      "time": 1797627601,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "XOM": {
-      "price": 153.885,
-      "change": 2.5011656564310902,
-      "time": 1797624305,
+      "price": 154.31,
+      "change": 2.7842536468394106,
+      "time": 1797627861,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMD": {
-      "price": 513.665,
-      "change": 1.2786387475846754,
-      "time": 1797624304,
+      "price": 512.84,
+      "change": 1.1159746046768455,
+      "time": 1797627602,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "CRM": {
-      "price": 158.285,
-      "change": -0.5997236875157074,
-      "time": 1797624304,
+      "price": 157.66,
+      "change": -0.9922130118060867,
+      "time": 1797627603,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "PLTR": {
-      "price": 203.785,
-      "change": 4.612422997946604,
-      "time": 1797624305,
+      "price": 204.26,
+      "change": 4.856262833675554,
+      "time": 1797627600,
       "currency": "USD",
       "marketState": "UNKNOWN"
     }
   },
   "pulse": {
-    "marketState": "REGULAR",
-    "headline": "Ανοδική εικόνα στην τελευταία διαθέσιμη συνεδρία. S&P 500 +1.49% · NASDAQ Composite +1.70% · NASDAQ 100 +1.42%.",
+    "marketState": "CLOSED",
+    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 +1.46% · NASDAQ Composite +1.92% · NASDAQ 100 +1.53%.",
     "breadth": "18 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
     "advancers": 18,
     "decliners": 2,
@@ -176,66 +176,82 @@
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "change": 1.4905649890225874,
-        "price": 7303.87,
-        "time": 1797624305
+        "change": 1.4552705444237495,
+        "price": 7301.33,
+        "time": 1797630032
       },
       {
         "symbol": "^IXIC",
         "name": "NASDAQ Composite",
-        "change": 1.6988206800802728,
-        "price": 24835.031,
-        "time": 1797624303
+        "change": 1.9164644841216576,
+        "price": 24888.18,
+        "time": 1797632159
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
-        "change": 1.4218704133484688,
-        "price": 27795.977,
-        "time": 1797624305
+        "change": 1.5341986211562,
+        "price": 27826.762,
+        "time": 1797632159
       }
     ],
     "leaders": [
       {
         "symbol": "PLTR",
         "name": "Palantir",
-        "change": 4.612422997946604,
+        "change": 4.856262833675554,
         "sector": "technology"
       },
       {
         "symbol": "TSLA",
         "name": "Tesla",
-        "change": 3.4013243624178977,
+        "change": 4.600696752918654,
         "sector": "consumer"
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
-        "change": 3.1580145719489994,
+        "change": 2.9485428051001796,
         "sector": "technology"
       }
     ],
     "laggards": [
       {
-        "symbol": "LLY",
-        "name": "Eli Lilly",
-        "change": -0.6384905660377386,
-        "sector": "healthcare"
-      },
-      {
         "symbol": "CRM",
         "name": "Salesforce",
-        "change": -0.5997236875157074,
+        "change": -0.9922130118060867,
         "sector": "technology"
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": 0.42668037527309294,
-        "sector": "chips"
+        "symbol": "LLY",
+        "name": "Eli Lilly",
+        "change": -0.7547169811320755,
+        "sector": "healthcare"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "change": 0.3749687526039402,
+        "sector": "technology"
       }
     ],
     "strongestNews": [
+      {
+        "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop - WSJ",
+        "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+        "source": "WSJ",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-18T22:29:00.000Z"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Nasdaq",
+        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+        "source": "Nasdaq",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-18T22:33:00.000Z"
+      },
       {
         "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
         "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
@@ -243,37 +259,63 @@
         "source": "WSJ",
         "confidence": "Χαμηλή",
         "publishedAt": "2026-12-18T13:15:00.000Z"
-      },
-      {
-        "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
-        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-        "source": "BNN Bloomberg",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-18T12:22:21.000Z"
-      },
-      {
-        "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-        "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-        "source": "Axios",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-18T12:04:21.000Z"
       }
     ],
-    "asOf": 1797624305
+    "asOf": 1797632159
   },
   "moves": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "change": 1.4905649890225874,
-      "price": 7303.87,
-      "intradayMove": 1.4905649890225874,
-      "movement": "S&P 500: ανοδική μεταβολή 1.49% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 1.4552705444237495,
+      "price": 7301.33,
+      "intradayMove": 1.4552705444237495,
+      "movement": "S&P 500: ανοδική μεταβολή 1.46% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+          "publishedAt": "2026-12-18T22:33:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+              "domain": "nasdaq.com"
+            }
+          ],
+          "importance": 75,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+          "publishedAt": "2026-12-18T22:29:00.000Z",
+          "domain": "wsj.com",
+          "source": "WSJ",
+          "description": "",
+          "category": "politics",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+              "domain": "wsj.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
@@ -290,66 +332,66 @@
               "domain": "wsj.com"
             }
           ],
-          "importance": 72,
+          "importance": 68,
           "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-          "publishedAt": "2026-12-18T12:22:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-              "domain": "bnnbloomberg.ca"
-            }
-          ],
-          "importance": 71,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
-          "domain": "axios.com",
-          "source": "Axios",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Axios",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-              "domain": "axios.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.824Z"
+      "updatedAt": "2026-12-18T23:38:53.232Z"
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "change": 1.6988206800802728,
-      "price": 24835.031,
-      "intradayMove": 1.6988206800802728,
-      "movement": "NASDAQ Composite: ανοδική μεταβολή 1.70% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 1.9164644841216576,
+      "price": 24888.18,
+      "intradayMove": 1.9164644841216576,
+      "movement": "NASDAQ Composite: ανοδική μεταβολή 1.92% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+          "publishedAt": "2026-12-18T22:29:00.000Z",
+          "domain": "wsj.com",
+          "source": "WSJ",
+          "description": "",
+          "category": "politics",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+              "domain": "wsj.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+          "publishedAt": "2026-12-18T22:33:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+              "domain": "nasdaq.com"
+            }
+          ],
+          "importance": 75,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
@@ -366,66 +408,66 @@
               "domain": "wsj.com"
             }
           ],
-          "importance": 72,
+          "importance": 68,
           "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-          "publishedAt": "2026-12-18T12:22:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-              "domain": "bnnbloomberg.ca"
-            }
-          ],
-          "importance": 71,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
-          "domain": "axios.com",
-          "source": "Axios",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Axios",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-              "domain": "axios.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.824Z"
+      "updatedAt": "2026-12-18T23:38:53.232Z"
     },
     {
       "symbol": "^NDX",
       "name": "NASDAQ 100",
-      "change": 1.4218704133484688,
-      "price": 27795.977,
-      "intradayMove": 1.4218704133484688,
-      "movement": "NASDAQ 100: ανοδική μεταβολή 1.42% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 1.5341986211562,
+      "price": 27826.762,
+      "intradayMove": 1.5341986211562,
+      "movement": "NASDAQ 100: ανοδική μεταβολή 1.53% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+          "publishedAt": "2026-12-18T22:29:00.000Z",
+          "domain": "wsj.com",
+          "source": "WSJ",
+          "description": "",
+          "category": "politics",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+              "domain": "wsj.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+          "publishedAt": "2026-12-18T22:33:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
+              "domain": "nasdaq.com"
+            }
+          ],
+          "importance": 75,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
@@ -442,64 +484,22 @@
               "domain": "wsj.com"
             }
           ],
-          "importance": 72,
+          "importance": 68,
           "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-          "publishedAt": "2026-12-18T12:22:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-              "domain": "bnnbloomberg.ca"
-            }
-          ],
-          "importance": 71,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
-          "domain": "axios.com",
-          "source": "Axios",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Axios",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-              "domain": "axios.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.824Z"
+      "updatedAt": "2026-12-18T23:38:53.232Z"
     },
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "change": 4.612422997946604,
-      "price": 203.785,
-      "intradayMove": 4.612422997946604,
-      "movement": "Palantir: ανοδική μεταβολή 4.61% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 3.19 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 4.856262833675554,
+      "price": 204.26,
+      "intradayMove": 4.856262833675554,
+      "movement": "Palantir: ανοδική μεταβολή 4.86% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 3.32 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
@@ -518,7 +518,7 @@
               "domain": "bnnbloomberg.ca"
             }
           ],
-          "importance": 71,
+          "importance": 67,
           "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -526,7 +526,7 @@
         {
           "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
           "domain": "axios.com",
           "source": "Axios",
           "description": "",
@@ -539,49 +539,28 @@
               "domain": "axios.com"
             }
           ],
-          "importance": 67,
+          "importance": 63,
           "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-          "publishedAt": "2026-12-17T22:54:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 52,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
+      "updatedAt": "2026-12-18T23:38:53.233Z"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "change": 3.4013243624178977,
-      "price": 388.82,
-      "intradayMove": 3.4013243624178977,
-      "movement": "Tesla: ανοδική μεταβολή 3.40% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 1.91 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 4.600696752918654,
+      "price": 393.33,
+      "intradayMove": 4.600696752918654,
+      "movement": "Tesla: ανοδική μεταβολή 4.60% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 3.15 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
           "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
           "domain": "axios.com",
           "source": "Axios",
           "description": "",
@@ -594,22 +573,22 @@
               "domain": "axios.com"
             }
           ],
-          "importance": 67,
+          "importance": 63,
           "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
+      "updatedAt": "2026-12-18T23:38:53.233Z"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "change": 3.1580145719489994,
-      "price": 453.07,
-      "intradayMove": 3.1580145719489994,
-      "movement": "Microsoft: ανοδική μεταβολή 3.16% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 1.74 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 2.9485428051001796,
+      "price": 452.15,
+      "intradayMove": 2.9485428051001796,
+      "movement": "Microsoft: ανοδική μεταβολή 2.95% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 1.41 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
@@ -628,7 +607,7 @@
               "domain": "bnnbloomberg.ca"
             }
           ],
-          "importance": 71,
+          "importance": 67,
           "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -636,7 +615,7 @@
         {
           "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
           "domain": "axios.com",
           "source": "Axios",
           "description": "",
@@ -649,125 +628,28 @@
               "domain": "axios.com"
             }
           ],
-          "importance": 67,
+          "importance": 63,
           "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-          "publishedAt": "2026-12-17T22:54:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 52,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
-    },
-    {
-      "symbol": "AAPL",
-      "name": "Apple",
-      "change": 2.7682292458856708,
-      "price": 337.83,
-      "intradayMove": 2.7682292458856708,
-      "movement": "Apple: ανοδική μεταβολή 2.77% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 1.35 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-          "publishedAt": "2026-12-18T12:22:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
-              "domain": "bnnbloomberg.ca"
-            }
-          ],
-          "importance": 71,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
-          "domain": "axios.com",
-          "source": "Axios",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Axios",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-              "domain": "axios.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-          "publishedAt": "2026-12-17T22:54:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 52,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
+      "updatedAt": "2026-12-18T23:38:53.233Z"
     },
     {
       "symbol": "XOM",
       "name": "Exxon",
-      "change": 2.5011656564310902,
-      "price": 153.885,
-      "intradayMove": 2.5011656564310902,
-      "movement": "Exxon: ανοδική μεταβολή 2.50% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 1.01 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 2.7842536468394106,
+      "price": 154.31,
+      "intradayMove": 2.7842536468394106,
+      "movement": "Exxon: ανοδική μεταβολή 2.78% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 1.33 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
           "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
           "domain": "axios.com",
           "source": "Axios",
           "description": "",
@@ -780,22 +662,22 @@
               "domain": "axios.com"
             }
           ],
-          "importance": 67,
+          "importance": 63,
           "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
+      "updatedAt": "2026-12-18T23:38:53.233Z"
     },
     {
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "change": 2.4592375592645395,
-      "price": 265.81,
-      "intradayMove": 2.4592375592645395,
-      "movement": "Amazon: ανοδική μεταβολή 2.46% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 1.04 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "change": 2.7469351747634754,
+      "price": 337.76,
+      "intradayMove": 2.7469351747634754,
+      "movement": "Apple: ανοδική μεταβολή 2.75% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή είναι 1.21 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
@@ -814,7 +696,7 @@
               "domain": "bnnbloomberg.ca"
             }
           ],
-          "importance": 71,
+          "importance": 67,
           "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -822,7 +704,7 @@
         {
           "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "publishedAt": "2026-12-18T12:04:21.000Z",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
           "domain": "axios.com",
           "source": "Axios",
           "description": "",
@@ -835,34 +717,89 @@
               "domain": "axios.com"
             }
           ],
-          "importance": 67,
+          "importance": 63,
           "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-18T23:38:53.233Z"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "change": 2.5041736227044993,
+      "price": 141.22,
+      "intradayMove": 2.5041736227044993,
+      "movement": "NVIDIA: ανοδική μεταβολή 2.50% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5",
+          "publishedAt": "2026-12-18T13:55:18.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "technology",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 61,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
         },
         {
-          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-          "publishedAt": "2026-12-17T22:54:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
+          "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - BNN Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
+          "publishedAt": "2026-12-18T12:22:21.000Z",
+          "domain": "bnnbloomberg.ca",
+          "source": "BNN Bloomberg",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
-              "domain": "nasdaq.com"
+              "name": "BNN Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5",
+              "domain": "bnnbloomberg.ca"
             }
           ],
-          "importance": 52,
+          "importance": 67,
           "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
+          "publishedAt": "2026-12-18T12:03:10.000Z",
+          "domain": "axios.com",
+          "source": "Axios",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
+              "domain": "axios.com"
+            }
+          ],
+          "importance": 63,
+          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-18T20:05:06.825Z"
+      "updatedAt": "2026-12-18T23:38:53.234Z"
     }
   ]
 }
