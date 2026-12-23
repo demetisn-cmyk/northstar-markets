@@ -2,11 +2,11 @@
   "mode": "live",
   "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-22T22:09:41.116Z",
+  "updatedAt": "2026-12-23T02:21:25.352Z",
   "quotes": {
     "^GSPC": {
       "price": 7318.07,
-      "change": -0.42304154488404316,
+      "change": 0.22927329678291192,
       "time": 1797975415,
       "currency": "USD",
       "marketState": "UNKNOWN"
@@ -14,14 +14,14 @@
     "^IXIC": {
       "price": 24745.98,
       "change": -1.0844622895300018,
-      "time": 1797977376,
+      "time": 1797977759,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
       "price": 27528.256,
       "change": -1.3250452112623747,
-      "time": 1797977378,
+      "time": 1797977759,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
@@ -168,7 +168,7 @@
   },
   "pulse": {
     "marketState": "CLOSED",
-    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 -0.42% · NASDAQ Composite -1.08% · NASDAQ 100 -1.33%.",
+    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 +0.23% · NASDAQ Composite -1.08% · NASDAQ 100 -1.33%.",
     "breadth": "12 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
     "advancers": 12,
     "decliners": 8,
@@ -176,7 +176,7 @@
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "change": -0.42304154488404316,
+        "change": 0.22927329678291192,
         "price": 7318.07,
         "time": 1797975415
       },
@@ -185,14 +185,14 @@
         "name": "NASDAQ Composite",
         "change": -1.0844622895300018,
         "price": 24745.98,
-        "time": 1797977376
+        "time": 1797977759
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
         "change": -1.3250452112623747,
         "price": 27528.256,
-        "time": 1797977378
+        "time": 1797977759
       }
     ],
     "leaders": [
@@ -237,12 +237,20 @@
     ],
     "strongestNews": [
       {
-        "title": "Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment - Cybersecurity Dive",
-        "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjVFbEk4MjYyeFlKeTFnbkdCU0t4U0N2Vy1qRW5JYmZvd2JwSkdRUFlwUUkzSnBVV1lLRURpZjVLQ1hEVkJBV1lBa0g5YmZnMlN5MzBHMV83a0phcEh0dUtndm9uM05zV000WVk2YU5rcGFwRUsxZUZKOHZCQ0pFSUc0OENRWEhxN3pnR0l5NjAyVHQ0aTRzSFFNVjNlSnU0NlNBWg?oc=5",
-        "source": "Cybersecurity Dive",
+        "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+        "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+        "source": "Bloomberg.com",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-22T17:10:11.000Z"
+        "publishedAt": "2026-12-23T01:37:00.000Z"
+      },
+      {
+        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+        "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+        "source": "Reuters",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-23T00:22:05.000Z"
       },
       {
         "title": "Dollar slips ahead of PCE inflation data - Reuters",
@@ -251,29 +259,42 @@
         "source": "Reuters",
         "confidence": "Χαμηλή",
         "publishedAt": "2026-12-22T19:50:10.000Z"
-      },
-      {
-        "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
-        "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGs2OG1YbzU4ZldtM1kyeTJNclkybnFqblFQei0xQVdDajVFV2RkSmY0cnpwWDYxWGdtcnhUcG44UmRBVjdKcXc0VS1MMWFBeDZ3NU4yZG9KQkpNUVZ0RDlpdnYweWJXdzE2bTFSZkpnVEEwcWJ1UE9WSDl5SFEtMXhSaXpvOTdVcTJzbktsX0tiTFdqd1E?oc=5",
-        "source": "Yahoo Finance",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-22T16:56:52.000Z"
       }
     ],
-    "asOf": 1797977378
+    "asOf": 1797977759
   },
   "moves": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "change": -0.42304154488404316,
+      "change": 0.22927329678291192,
       "price": 7318.07,
-      "intradayMove": -0.42304154488404316,
-      "movement": "S&P 500: πτωτική μεταβολή 0.42% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "intradayMove": 0.22927329678291192,
+      "movement": "S&P 500: ανοδική μεταβολή 0.23% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "publishedAt": "2026-12-23T00:22:05.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
         {
           "title": "Stock Market Today: Nasdaq, S&P 500 Futures Slide as Chip Stocks Plunge After Congress Approves Bills to Curb Exports - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWFoTURDTzllUFpDR3cwZWlKLXZ2SGc2VFVVeFJjLXVXSWp5M2VEdDlJYURGcDY5UVJLbkU2MlZOOWdBMkE0T3p2b2owRDdONHh0WTVrYi1Mb3dtNEZjai1FWnY3MVdyZTY3RUhjTmhOODRZRUJHOHJsLW5rR09RSkhMb1FENnNVMGluZkpPTndNaUNnc1Jz?oc=5",
@@ -290,55 +311,34 @@
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 62,
+          "importance": 57,
           "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
           "confidence": "Χαμηλή",
           "directMatch": true
         },
         {
-          "title": "Dollar slips ahead of PCE inflation data - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-          "publishedAt": "2026-12-22T19:50:10.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publishedAt": "2026-12-23T01:37:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
           "description": "",
-          "category": "macro",
+          "category": "technology",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-              "domain": "reuters.com"
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+              "domain": "bloomberg.com"
             }
           ],
-          "importance": 77,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-              "domain": "barrons.com"
-            }
-          ],
-          "importance": 72,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 79,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.350Z"
     },
     {
       "symbol": "^IXIC",
@@ -347,9 +347,51 @@
       "price": 24745.98,
       "intradayMove": -1.0844622895300018,
       "movement": "NASDAQ Composite: πτωτική μεταβολή 1.08% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 1.31 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publishedAt": "2026-12-23T01:37:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "technology",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "publishedAt": "2026-12-23T00:22:05.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "Dollar slips ahead of PCE inflation data - Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
@@ -366,55 +408,13 @@
               "domain": "reuters.com"
             }
           ],
-          "importance": 77,
+          "importance": 73,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-              "domain": "barrons.com"
-            }
-          ],
-          "importance": 72,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWNnaG1NdmdvN1ZIZGZrRzdCbnl1cEs5SThDWVBlZmVRMV9YWVMwX19TS05Fb1NCOExVZzdmNXpKa0ZHRXVNWU5aQWVjVlhHVm1zaXZZVHQ4WXI1NWxWbEpuLTdNd1pjdmFyYmNtUU5ZNGlIZ1VWdm9Rc0NvZndseXRxbGRSeXR1Vkg2UzlTNXk3aWdNcERjeE9oYUN3OFppclRjYWx0TjJsYXozcGJKTm9CNmNJQWlYOFBpeFJQbnl3d1VSZ0xn0gHMAUFVX3lxTE9WM0FZeS1wOUsxZEwzWWhHNllaU19rZFkydEUzV1JkVFRJVE43dENsQ0tyVzFKQm9icjVfOFlNanRkR0taVlQ0cTZSTHNvdzJyaEZxUlZ1azFkemFXN3Axemw3QW0yT09sdG9xZi1kanJ2ZXNPczZKU0J3d1J3ZW5nVThMNlRDdWloTUdlZndDY1B3LWFLTDB1MVAzcUFtcGJFcnJxdWYzS3BnQ3Q2a1ppbDYybnhRQ3FBa2QwYlB3ZGwyUklyM0psZ0pHRw?oc=5",
-          "publishedAt": "2026-12-22T15:17:37.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWNnaG1NdmdvN1ZIZGZrRzdCbnl1cEs5SThDWVBlZmVRMV9YWVMwX19TS05Fb1NCOExVZzdmNXpKa0ZHRXVNWU5aQWVjVlhHVm1zaXZZVHQ4WXI1NWxWbEpuLTdNd1pjdmFyYmNtUU5ZNGlIZ1VWdm9Rc0NvZndseXRxbGRSeXR1Vkg2UzlTNXk3aWdNcERjeE9oYUN3OFppclRjYWx0TjJsYXozcGJKTm9CNmNJQWlYOFBpeFJQbnl3d1VSZ0xn0gHMAUFVX3lxTE9WM0FZeS1wOUsxZEwzWWhHNllaU19rZFkydEUzV1JkVFRJVE43dENsQ0tyVzFKQm9icjVfOFlNanRkR0taVlQ0cTZSTHNvdzJyaEZxUlZ1azFkemFXN3Axemw3QW0yT09sdG9xZi1kanJ2ZXNPczZKU0J3d1J3ZW5nVThMNlRDdWloTUdlZndDY1B3LWFLTDB1MVAzcUFtcGJFcnJxdWYzS3BnQ3Q2a1ppbDYybnhRQ3FBa2QwYlB3ZGwyUklyM0psZ0pHRw?oc=5",
-              "domain": "cnbctv18.com"
-            }
-          ],
-          "importance": 68,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.350Z"
     },
     {
       "symbol": "^NDX",
@@ -423,9 +423,51 @@
       "price": 27528.256,
       "intradayMove": -1.3250452112623747,
       "movement": "NASDAQ 100: πτωτική μεταβολή 1.33% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 1.55 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publishedAt": "2026-12-23T01:37:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "technology",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "publishedAt": "2026-12-23T00:22:05.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "Dollar slips ahead of PCE inflation data - Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
@@ -442,55 +484,13 @@
               "domain": "reuters.com"
             }
           ],
-          "importance": 77,
+          "importance": 73,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-              "domain": "barrons.com"
-            }
-          ],
-          "importance": 72,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWNnaG1NdmdvN1ZIZGZrRzdCbnl1cEs5SThDWVBlZmVRMV9YWVMwX19TS05Fb1NCOExVZzdmNXpKa0ZHRXVNWU5aQWVjVlhHVm1zaXZZVHQ4WXI1NWxWbEpuLTdNd1pjdmFyYmNtUU5ZNGlIZ1VWdm9Rc0NvZndseXRxbGRSeXR1Vkg2UzlTNXk3aWdNcERjeE9oYUN3OFppclRjYWx0TjJsYXozcGJKTm9CNmNJQWlYOFBpeFJQbnl3d1VSZ0xn0gHMAUFVX3lxTE9WM0FZeS1wOUsxZEwzWWhHNllaU19rZFkydEUzV1JkVFRJVE43dENsQ0tyVzFKQm9icjVfOFlNanRkR0taVlQ0cTZSTHNvdzJyaEZxUlZ1azFkemFXN3Axemw3QW0yT09sdG9xZi1kanJ2ZXNPczZKU0J3d1J3ZW5nVThMNlRDdWloTUdlZndDY1B3LWFLTDB1MVAzcUFtcGJFcnJxdWYzS3BnQ3Q2a1ppbDYybnhRQ3FBa2QwYlB3ZGwyUklyM0psZ0pHRw?oc=5",
-          "publishedAt": "2026-12-22T15:17:37.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWNnaG1NdmdvN1ZIZGZrRzdCbnl1cEs5SThDWVBlZmVRMV9YWVMwX19TS05Fb1NCOExVZzdmNXpKa0ZHRXVNWU5aQWVjVlhHVm1zaXZZVHQ4WXI1NWxWbEpuLTdNd1pjdmFyYmNtUU5ZNGlIZ1VWdm9Rc0NvZndseXRxbGRSeXR1Vkg2UzlTNXk3aWdNcERjeE9oYUN3OFppclRjYWx0TjJsYXozcGJKTm9CNmNJQWlYOFBpeFJQbnl3d1VSZ0xn0gHMAUFVX3lxTE9WM0FZeS1wOUsxZEwzWWhHNllaU19rZFkydEUzV1JkVFRJVE43dENsQ0tyVzFKQm9icjVfOFlNanRkR0taVlQ0cTZSTHNvdzJyaEZxUlZ1azFkemFXN3Axemw3QW0yT09sdG9xZi1kanJ2ZXNPczZKU0J3d1J3ZW5nVThMNlRDdWloTUdlZndDY1B3LWFLTDB1MVAzcUFtcGJFcnJxdWYzS3BnQ3Q2a1ppbDYybnhRQ3FBa2QwYlB3ZGwyUklyM0psZ0pHRw?oc=5",
-              "domain": "cnbctv18.com"
-            }
-          ],
-          "importance": 68,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     },
     {
       "symbol": "AMD",
@@ -523,7 +523,7 @@
               "domain": "aol.co.uk"
             }
           ],
-          "importance": 74,
+          "importance": 69,
           "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
           "confidence": "Χαμηλή",
           "directMatch": true
@@ -544,34 +544,34 @@
               "domain": "cnbctv18.com"
             }
           ],
-          "importance": 68,
+          "importance": 63,
           "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": true
         },
         {
-          "title": "Dollar slips ahead of PCE inflation data - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-          "publishedAt": "2026-12-22T19:50:10.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publishedAt": "2026-12-23T01:37:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
           "description": "",
-          "category": "macro",
+          "category": "technology",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-              "domain": "reuters.com"
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+              "domain": "bloomberg.com"
             }
           ],
-          "importance": 77,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "importance": 79,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     },
     {
       "symbol": "NVDA",
@@ -581,8 +581,29 @@
       "intradayMove": -4.602658371040718,
       "movement": "NVIDIA: πτωτική μεταβολή 4.60% έναντι του προηγούμενου κλεισίματος.",
       "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης. Η μεταβολή είναι 3.28 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Μέτρια",
+      "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "publishedAt": "2026-12-23T00:22:05.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
         {
           "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGs2OG1YbzU4ZldtM1kyeTJNclkybnFqblFQei0xQVdDajVFV2RkSmY0cnpwWDYxWGdtcnhUcG44UmRBVjdKcXc0VS1MMWFBeDZ3NU4yZG9KQkpNUVZ0RDlpdnYweWJXdzE2bTFSZkpnVEEwcWJ1UE9WSDl5SFEtMXhSaXpvOTdVcTJzbktsX0tiTFdqd1E?oc=5",
@@ -604,7 +625,7 @@
               "domain": "aol.co.uk"
             }
           ],
-          "importance": 74,
+          "importance": 69,
           "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
           "confidence": "Χαμηλή",
           "directMatch": true
@@ -625,34 +646,13 @@
               "domain": "cnbctv18.com"
             }
           ],
-          "importance": 68,
+          "importance": 63,
           "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": true
-        },
-        {
-          "title": "Dollar slips ahead of PCE inflation data - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-          "publishedAt": "2026-12-22T19:50:10.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 77,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     },
     {
       "symbol": "AVGO",
@@ -661,9 +661,51 @@
       "price": 388.94,
       "intradayMove": -2.7139248105255316,
       "movement": "Broadcom: πτωτική μεταβολή 2.71% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
+        {
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publishedAt": "2026-12-23T01:37:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "technology",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "publishedAt": "2026-12-23T00:22:05.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Η αλλαγή αξιολόγησης μπορεί να επηρεάσει βραχυπρόθεσμα τις προσδοκίες και τη ροή εντολών, αλλά βασίζεται σε παραδοχές αναλυτή. Χρειάζεται έλεγχος των εκτιμήσεων κερδών και των στοιχείων ζήτησης.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
         {
           "title": "Dollar slips ahead of PCE inflation data - Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
@@ -680,55 +722,13 @@
               "domain": "reuters.com"
             }
           ],
-          "importance": 77,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-              "domain": "barrons.com"
-            }
-          ],
-          "importance": 72,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Rate Hikes & AI Funding Doubts Put Volatility in Focus - ETF Trends",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmZCZ25vY2xuUFY1NDVHUTI0ZkZyaW1WZV9jSVBwZkhfbHhsNm9yMzQwTWdRLWgxZkZtbm1mcDdWS1NKYmlOeFR5ZDNLM3lTSlNrS3VPMDJSVV84by1LMjRleHVyX01oUkpDNzlPMUpQTkJJSnY2bnJDdy1hQUVRVEwyMTk1Q0V3ZEFPY2dNVVU3bVprNXJERmN0MVBpUnlR0gGmAUFVX3lxTFBudjRoOW40VXFnRDZGUjA2dTlDNkVZcTI4bTVZMHRWdkhtLXQ5WGtZWHNCNEE2RWxuTnhXMmxhNGN4d0VONU5pcWlrcG95RGVmMmZ5TXNWeEI2c0JFdG5WOUt6NUpDRjMtbVFCdTM1dG01bmZVVjMzMUtTcHRTbUJJUUdEZTBlNE90TXRNblEtMDJOMkVYbEdDUFVaWTB2ZDlGa0JaR0E?oc=5",
-          "publishedAt": "2026-12-22T13:00:27.000Z",
-          "domain": "etftrends.com",
-          "source": "ETF Trends",
-          "description": "",
-          "category": "technology",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "ETF Trends",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmZCZ25vY2xuUFY1NDVHUTI0ZkZyaW1WZV9jSVBwZkhfbHhsNm9yMzQwTWdRLWgxZkZtbm1mcDdWS1NKYmlOeFR5ZDNLM3lTSlNrS3VPMDJSVV84by1LMjRleHVyX01oUkpDNzlPMUpQTkJJSnY2bnJDdy1hQUVRVEwyMTk1Q0V3ZEFPY2dNVVU3bVprNXJERmN0MVBpUnlR0gGmAUFVX3lxTFBudjRoOW40VXFnRDZGUjA2dTlDNkVZcTI4bTVZMHRWdkhtLXQ5WGtZWHNCNEE2RWxuTnhXMmxhNGN4d0VONU5pcWlrcG95RGVmMmZ5TXNWeEI2c0JFdG5WOUt6NUpDRjMtbVFCdTM1dG01bmZVVjMzMUtTcHRTbUJJUUdEZTBlNE90TXRNblEtMDJOMkVYbEdDUFVaWTB2ZDlGa0JaR0E?oc=5",
-              "domain": "etftrends.com"
-            }
-          ],
-          "importance": 69,
+          "importance": 73,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     },
     {
       "symbol": "ORCL",
@@ -737,30 +737,9 @@
       "price": 118.06,
       "intradayMove": -2.413622086295257,
       "movement": "Oracle: πτωτική μεταβολή 2.41% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση. Η μεταβολή είναι 1.09 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.09 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
-        {
-          "title": "Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment - Cybersecurity Dive",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjVFbEk4MjYyeFlKeTFnbkdCU0t4U0N2Vy1qRW5JYmZvd2JwSkdRUFlwUUkzSnBVV1lLRURpZjVLQ1hEVkJBV1lBa0g5YmZnMlN5MzBHMV83a0phcEh0dUtndm9uM05zV000WVk2YU5rcGFwRUsxZUZKOHZCQ0pFSUc0OENRWEhxN3pnR0l5NjAyVHQ0aTRzSFFNVjNlSnU0NlNBWg?oc=5",
-          "publishedAt": "2026-12-22T17:10:11.000Z",
-          "domain": "cybersecuritydive.com",
-          "source": "Cybersecurity Dive",
-          "description": "",
-          "category": "technology",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Cybersecurity Dive",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjVFbEk4MjYyeFlKeTFnbkdCU0t4U0N2Vy1qRW5JYmZvd2JwSkdRUFlwUUkzSnBVV1lLRURpZjVLQ1hEVkJBV1lBa0g5YmZnMlN5MzBHMV83a0phcEh0dUtndm9uM05zV000WVk2YU5rcGFwRUsxZUZKOHZCQ0pFSUc0OENRWEhxN3pnR0l5NjAyVHQ0aTRzSFFNVjNlSnU0NlNBWg?oc=5",
-              "domain": "cybersecuritydive.com"
-            }
-          ],
-          "importance": 78,
-          "whyItMatters": "Η είδηση μπορεί να επηρεάσει τις προσδοκίες της αγοράς, αλλά το κανάλι μετάδοσης χρειάζεται επιβεβαίωση από επίσημα στοιχεία ή εταιρική ανακοίνωση.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
         {
           "title": "Dollar slips ahead of PCE inflation data - Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
@@ -777,7 +756,28 @@
               "domain": "reuters.com"
             }
           ],
-          "importance": 77,
+          "importance": 73,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+          "publishedAt": "2026-12-22T19:42:37.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 72,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -798,13 +798,13 @@
               "domain": "barrons.com"
             }
           ],
-          "importance": 72,
+          "importance": 68,
           "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     },
     {
       "symbol": "XOM",
@@ -813,7 +813,7 @@
       "price": 158.67,
       "intradayMove": 1.776779987171252,
       "movement": "Exxon: ανοδική μεταβολή 1.78% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 2.20 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.55 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
@@ -832,7 +832,28 @@
               "domain": "reuters.com"
             }
           ],
-          "importance": 77,
+          "importance": 73,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+          "publishedAt": "2026-12-22T19:42:37.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 72,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -853,34 +874,13 @@
               "domain": "etftrends.com"
             }
           ],
-          "importance": 69,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Canadian Stock Market Today: TSX Futures Dip As Bond Yields Weigh On Sentiment - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUm1lMWFMbUxkUnJHaHMyTTBRWEtOSVBCR2VRc2VyTXFqenNjbWdtZ1ZsaHVPRGlCeTNwY3NPdHFzOVlkNHoya3R1Q2ZpcENkbi1iek9sSW1CcDRmLVF6alRrWE93VmVNdkp3ZWpvZENRX05DRms0V3FwMEk2NGtQeUF4V3FBclY0RVA3am5MS2h4TEF1VkdQLWtBNGY?oc=5",
-          "publishedAt": "2026-12-22T13:10:32.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUm1lMWFMbUxkUnJHaHMyTTBRWEtOSVBCR2VRc2VyTXFqenNjbWdtZ1ZsaHVPRGlCeTNwY3NPdHFzOVlkNHoya3R1Q2ZpcENkbi1iek9sSW1CcDRmLVF6alRrWE93VmVNdkp3ZWpvZENRX05DRms0V3FwMEk2NGtQeUF4V3FBclY0RVA3am5MS2h4TEF1VkdQLWtBNGY?oc=5",
-              "domain": "finance.yahoo.com"
-            }
-          ],
-          "importance": 62,
+          "importance": 65,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-22T22:09:41.115Z"
+      "updatedAt": "2026-12-23T02:21:25.351Z"
     }
   ]
 }
