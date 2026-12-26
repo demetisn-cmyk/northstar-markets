@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "marketState": "REGULAR",
+  "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-25T20:35:11.529Z",
+  "updatedAt": "2026-12-26T00:33:21.282Z",
   "quotes": {
     "^GSPC": {
       "price": 7430.93,
@@ -167,8 +167,8 @@
     }
   },
   "pulse": {
-    "marketState": "REGULAR",
-    "headline": "Ανοδική εικόνα στην τελευταία διαθέσιμη συνεδρία. S&P 500 +0.71% · NASDAQ Composite +0.63% · NASDAQ 100 +0.50%.",
+    "marketState": "CLOSED",
+    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 +0.71% · NASDAQ Composite +0.63% · NASDAQ 100 +0.50%.",
     "breadth": "17 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
     "advancers": 17,
     "decliners": 3,
@@ -235,32 +235,7 @@
         "sector": "consumer"
       }
     ],
-    "strongestNews": [
-      {
-        "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-        "source": "The Dark Side Of The Boom",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-25T12:01:58.000Z"
-      },
-      {
-        "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-        "source": "DD News",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-25T05:21:26.000Z"
-      },
-      {
-        "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-        "source": "Yahoo Finance",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-25T09:26:02.000Z"
-      }
-    ],
+    "strongestNews": [],
     "asOf": 1798139759
   },
   "moves": [
@@ -271,79 +246,10 @@
       "price": 7430.93,
       "intradayMove": 0.7113969890654487,
       "movement": "S&P 500: ανοδική μεταβολή 0.71% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.528Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     },
     {
       "symbol": "^IXIC",
@@ -352,79 +258,10 @@
       "price": 25187.15,
       "intradayMove": 0.6320157970587983,
       "movement": "NASDAQ Composite: ανοδική μεταβολή 0.63% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.528Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     },
     {
       "symbol": "^NDX",
@@ -433,79 +270,10 @@
       "price": 28003.512,
       "intradayMove": 0.4969272791001877,
       "movement": "NASDAQ 100: ανοδική μεταβολή 0.50% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.528Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     },
     {
       "symbol": "ORCL",
@@ -514,79 +282,10 @@
       "price": 120.04,
       "intradayMove": 1.8842301816330107,
       "movement": "Oracle: ανοδική μεταβολή 1.88% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.529Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     },
     {
       "symbol": "CRM",
@@ -595,79 +294,10 @@
       "price": 156.67,
       "intradayMove": 1.866059817945368,
       "movement": "Salesforce: ανοδική μεταβολή 1.87% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.37 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.37 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.529Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     },
     {
       "symbol": "LLY",
@@ -676,79 +306,10 @@
       "price": 1349.81,
       "intradayMove": 1.5482647848754487,
       "movement": "Eli Lilly: ανοδική μεταβολή 1.55% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-          "publishedAt": "2026-12-25T12:01:58.000Z",
-          "domain": "thedarksideoftheboom.substack.com",
-          "source": "The Dark Side Of The Boom",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "The Dark Side Of The Boom",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-              "domain": "thedarksideoftheboom.substack.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-          "publishedAt": "2026-12-25T05:21:26.000Z",
-          "domain": "ddnews.gov.in",
-          "source": "DD News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "DD News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-              "domain": "ddnews.gov.in"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "publishedAt": "2026-12-25T09:26:02.000Z",
-          "domain": "finance.yahoo.com",
-          "source": "Yahoo Finance",
-          "description": "",
-          "category": "macro",
-          "corroborations": 2,
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-              "domain": "finance.yahoo.com"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-              "domain": "fool.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-25T20:35:11.529Z"
+      "articles": [],
+      "updatedAt": "2026-12-26T00:33:21.282Z"
     }
   ]
 }
