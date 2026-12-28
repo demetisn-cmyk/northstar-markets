@@ -2,7 +2,7 @@
   "mode": "live",
   "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-26T00:33:21.282Z",
+  "updatedAt": "2026-12-28T05:20:25.743Z",
   "quotes": {
     "^GSPC": {
       "price": 7430.93,
@@ -13,14 +13,14 @@
     },
     "^IXIC": {
       "price": 25187.15,
-      "change": 0.6320157970587983,
+      "change": 0.6318670342402871,
       "time": 1798139759,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
       "price": 28003.512,
-      "change": 0.4969272791001877,
+      "change": 0.49708236138524603,
       "time": 1798139759,
       "currency": "USD",
       "marketState": "UNKNOWN"
@@ -183,14 +183,14 @@
       {
         "symbol": "^IXIC",
         "name": "NASDAQ Composite",
-        "change": 0.6320157970587983,
+        "change": 0.6318670342402871,
         "price": 25187.15,
         "time": 1798139759
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
-        "change": 0.4969272791001877,
+        "change": 0.49708236138524603,
         "price": 28003.512,
         "time": 1798139759
       }
@@ -235,7 +235,32 @@
         "sector": "consumer"
       }
     ],
-    "strongestNews": [],
+    "strongestNews": [
+      {
+        "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+        "source": "Bloomberg.com",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-28T04:08:00.000Z"
+      },
+      {
+        "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill - WSJ",
+        "whyItMatters": "Μπορεί να μετακινήσει το ενεργειακό ή γεωπολιτικό ασφάλιστρο κινδύνου. Επιβεβαίωση θα φανεί σε τιμές πετρελαίου, μεταφορές, αποδόσεις και κλάδους με μεγάλη ενεργειακή έκθεση.",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+        "source": "WSJ",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-28T03:54:00.000Z"
+      },
+      {
+        "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+        "source": "National Security Journal",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-27T23:52:20.000Z"
+      }
+    ],
     "asOf": 1798139759
   },
   "moves": [
@@ -246,34 +271,226 @@
       "price": 7430.93,
       "intradayMove": 0.7113969890654487,
       "movement": "S&P 500: ανοδική μεταβολή 0.71% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+          "publishedAt": "2026-12-27T12:00:00.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 52,
+          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "confidence": "Χαμηλή",
+          "directMatch": true
+        },
+        {
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+          "publishedAt": "2026-12-28T04:08:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.742Z"
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "change": 0.6320157970587983,
+      "change": 0.6318670342402871,
       "price": 25187.15,
-      "intradayMove": 0.6320157970587983,
+      "intradayMove": 0.6318670342402871,
       "movement": "NASDAQ Composite: ανοδική μεταβολή 0.63% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+          "publishedAt": "2026-12-28T04:08:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+          "publishedAt": "2026-12-28T01:28:50.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.742Z"
     },
     {
       "symbol": "^NDX",
       "name": "NASDAQ 100",
-      "change": 0.4969272791001877,
+      "change": 0.49708236138524603,
       "price": 28003.512,
-      "intradayMove": 0.4969272791001877,
+      "intradayMove": 0.49708236138524603,
       "movement": "NASDAQ 100: ανοδική μεταβολή 0.50% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+          "publishedAt": "2026-12-28T04:08:00.000Z",
+          "domain": "bloomberg.com",
+          "source": "Bloomberg.com",
+          "description": "",
+          "category": "company",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+              "domain": "bloomberg.com"
+            }
+          ],
+          "importance": 79,
+          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+          "publishedAt": "2026-12-28T01:28:50.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.742Z"
     },
     {
       "symbol": "ORCL",
@@ -282,10 +499,53 @@
       "price": 120.04,
       "intradayMove": 1.8842301816330107,
       "movement": "Oracle: ανοδική μεταβολή 1.88% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.39 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+          "publishedAt": "2026-12-28T01:28:50.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.742Z"
     },
     {
       "symbol": "CRM",
@@ -294,10 +554,53 @@
       "price": 156.67,
       "intradayMove": 1.866059817945368,
       "movement": "Salesforce: ανοδική μεταβολή 1.87% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.37 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.37 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+          "publishedAt": "2026-12-28T01:28:50.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.742Z"
     },
     {
       "symbol": "LLY",
@@ -306,10 +609,53 @@
       "price": 1349.81,
       "intradayMove": 1.5482647848754487,
       "movement": "Eli Lilly: ανοδική μεταβολή 1.55% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
-      "articles": [],
-      "updatedAt": "2026-12-26T00:33:21.282Z"
+      "articles": [
+        {
+          "title": "Trump Just Got Handed Proof of a Deeper Problem: Stocks Are Up 8.6% This Year, but Inflation Is 3.8% and Rates Keep Rising - National Security Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+          "publishedAt": "2026-12-27T23:52:20.000Z",
+          "domain": "nationalsecurityjournal.org",
+          "source": "National Security Journal",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "National Security Journal",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmdUcXZTVjE1NlduZnc0LW15cXhWaFZOQnhPOGdNMklhbEgxM1dOX3JZUFZUM09lTDdYNXZaZG5URXdCalpPLTA0bDc2bGFhb1dDa2RTTTJjZWJFb3BJTFVldGs1SDIxMl9ZMjlvZ1BvRnk1S1ZCWTc0Tjh1X1pKdnNOQzdNRFRxQVRkc21XOEFXeXB5MGZjM2hURUVMSzh4N3BYTmVLMjdtdHVBRHlrUmtQVkUtY25tTXh1VWZRX1lza0xoSEVwYWVKY3RXd2hBT1EwaG42MDBJaXVtVlZGNTJOTGw2c0Rfc2pJ?oc=5",
+              "domain": "nationalsecurityjournal.org"
+            }
+          ],
+          "importance": 78,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+          "publishedAt": "2026-12-28T01:28:50.000Z",
+          "domain": "reuters.com",
+          "source": "Reuters",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+              "domain": "reuters.com"
+            }
+          ],
+          "importance": 58,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-28T05:20:25.743Z"
     }
   ]
 }
