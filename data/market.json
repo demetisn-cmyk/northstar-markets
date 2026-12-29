@@ -1,682 +1,724 @@
 {
   "mode": "live",
-  "marketState": "CLOSED",
+  "marketState": "REGULAR",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-29T06:55:14.449Z",
+  "updatedAt": "2026-12-29T15:40:04.583Z",
   "quotes": {
     "^GSPC": {
-      "price": 7418.97,
-      "change": -0.1609488987246554,
-      "time": 1798493812,
+      "price": 7406.08,
+      "change": -0.17374379462378642,
+      "time": 1798558799,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^IXIC": {
-      "price": 25090.63,
-      "change": -0.38321128035526225,
-      "time": 1798496159,
+      "price": 25080.482,
+      "change": -0.04044537741778922,
+      "time": 1798558800,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
-      "price": 27924.635,
-      "change": -0.281668242183339,
-      "time": 1798496159,
+      "price": 27931.75,
+      "change": 0.02547929453689046,
+      "time": 1798558801,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AAPL": {
-      "price": 343.76,
-      "change": -0.5525501200567087,
-      "time": 1798491601,
+      "price": 343.75,
+      "change": -0.002909006283450927,
+      "time": 1798558802,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "MSFT": {
-      "price": 463.73,
-      "change": -0.6214774017958505,
-      "time": 1798491601,
+      "price": 462.21,
+      "change": -0.32777693916719614,
+      "time": 1798558800,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NVDA": {
-      "price": 141.85,
-      "change": 0.014101388986802375,
-      "time": 1798491600,
+      "price": 141.86,
+      "change": 0.007049700387747147,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMZN": {
-      "price": 274.04,
-      "change": -0.06199628022317169,
-      "time": 1798491600,
+      "price": 273.115,
+      "change": -0.3375419646766937,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "GOOGL": {
-      "price": 290.16,
-      "change": -0.9388549383769758,
-      "time": 1798491601,
+      "price": 287.46,
+      "change": -0.93052109181143,
+      "time": 1798558799,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "META": {
-      "price": 729.11,
-      "change": -1.0557885166035599,
-      "time": 1798491601,
+      "price": 727.8,
+      "change": -0.17967110586880705,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "BRK-B": {
-      "price": 589.19,
-      "change": 0.22965432770822378,
-      "time": 1798491830,
+      "price": 587.81,
+      "change": -0.23421986116534718,
+      "time": 1798558795,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AVGO": {
-      "price": 404.12,
-      "change": 1.4408353833023768,
-      "time": 1798491601,
+      "price": 404.98,
+      "change": 0.21280807680887204,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "TSLA": {
-      "price": 385.83,
-      "change": -1.9541573490546855,
-      "time": 1798491600,
+      "price": 386.95,
+      "change": 0.2902832853847561,
+      "time": 1798558804,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "JPM": {
-      "price": 311.42,
-      "change": -0.02568218298554866,
-      "time": 1798491602,
+      "price": 311.36,
+      "change": -0.019266585318862717,
+      "time": 1798558801,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "WMT": {
-      "price": 124.33,
-      "change": -0.3047069200545229,
-      "time": 1798491600,
+      "price": 124.2,
+      "change": -0.1045604439797277,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "LLY": {
-      "price": 1346.24,
-      "change": -0.2644816677902769,
-      "time": 1798491831,
+      "price": 1342.47,
+      "change": -0.2800392203470393,
+      "time": 1798558802,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "ORCL": {
-      "price": 117.71,
-      "change": -1.9410196601133058,
-      "time": 1798491824,
+      "price": 116.52,
+      "change": -1.010959136861777,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "NFLX": {
-      "price": 64.6,
-      "change": -1.5093764293337537,
-      "time": 1798491600,
+      "price": 64.015,
+      "change": -0.905572755417947,
+      "time": 1798558800,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "V": {
-      "price": 447.08,
-      "change": -0.07375785074094028,
-      "time": 1798491602,
+      "price": 446.55,
+      "change": -0.11854701619396366,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "COST": {
-      "price": 1053.08,
-      "change": 0.12074424088000513,
-      "time": 1798491600,
+      "price": 1051.58,
+      "change": -0.1424393208493182,
+      "time": 1798558763,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "XOM": {
-      "price": 161.4,
-      "change": 0.7742257742257799,
-      "time": 1798491732,
+      "price": 162.83,
+      "change": 0.8859975216852582,
+      "time": 1798558803,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "AMD": {
-      "price": 484.13,
-      "change": 0.6298066929952136,
-      "time": 1798491601,
+      "price": 482.65,
+      "change": -0.30570301365336133,
+      "time": 1798558802,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "CRM": {
-      "price": 156.03,
-      "change": -0.4085019467670814,
-      "time": 1798491602,
+      "price": 155.965,
+      "change": -0.041658655386783136,
+      "time": 1798558796,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "PLTR": {
-      "price": 206.82,
-      "change": -0.6437355880092254,
-      "time": 1798491600,
+      "price": 209.81,
+      "change": 1.4457015762498835,
+      "time": 1798558792,
       "currency": "USD",
       "marketState": "UNKNOWN"
     }
   },
   "pulse": {
-    "marketState": "CLOSED",
-    "headline": "Η αγορά των ΗΠΑ είναι κλειστή. Τελευταίες διαθέσιμες τιμές: S&P 500 -0.16% · NASDAQ Composite -0.38% · NASDAQ 100 -0.28%.",
-    "breadth": "6 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
-    "advancers": 6,
-    "decliners": 14,
+    "marketState": "REGULAR",
+    "headline": "Μικτή / κοντά στο μηδέν εικόνα στην τελευταία διαθέσιμη συνεδρία. S&P 500 -0.17% · NASDAQ Composite -0.04% · NASDAQ 100 +0.03%.",
+    "breadth": "5 από 20 παρακολουθούμενες εταιρείες είναι ανοδικές",
+    "advancers": 5,
+    "decliners": 15,
     "indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "change": -0.1609488987246554,
-        "price": 7418.97,
-        "time": 1798493812
+        "change": -0.17374379462378642,
+        "price": 7406.08,
+        "time": 1798558799
       },
       {
         "symbol": "^IXIC",
         "name": "NASDAQ Composite",
-        "change": -0.38321128035526225,
-        "price": 25090.63,
-        "time": 1798496159
+        "change": -0.04044537741778922,
+        "price": 25080.482,
+        "time": 1798558800
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
-        "change": -0.281668242183339,
-        "price": 27924.635,
-        "time": 1798496159
+        "change": 0.02547929453689046,
+        "price": 27931.75,
+        "time": 1798558801
       }
     ],
     "leaders": [
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "change": 1.4408353833023768,
-        "sector": "chips"
+        "symbol": "PLTR",
+        "name": "Palantir",
+        "change": 1.4457015762498835,
+        "sector": "technology"
       },
       {
         "symbol": "XOM",
         "name": "Exxon",
-        "change": 0.7742257742257799,
+        "change": 0.8859975216852582,
         "sector": "energy"
       },
       {
-        "symbol": "AMD",
-        "name": "AMD",
-        "change": 0.6298066929952136,
-        "sector": "chips"
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "change": 0.2902832853847561,
+        "sector": "consumer"
       }
     ],
     "laggards": [
       {
-        "symbol": "TSLA",
-        "name": "Tesla",
-        "change": -1.9541573490546855,
-        "sector": "consumer"
-      },
-      {
         "symbol": "ORCL",
         "name": "Oracle",
-        "change": -1.9410196601133058,
+        "change": -1.010959136861777,
+        "sector": "technology"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet",
+        "change": -0.93052109181143,
         "sector": "technology"
       },
       {
         "symbol": "NFLX",
         "name": "Netflix",
-        "change": -1.5093764293337537,
+        "change": -0.905572755417947,
         "sector": "media"
       }
     ],
     "strongestNews": [
       {
-        "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-        "source": "Reuters",
+        "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+        "source": "CNBC TV18",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-28T21:58:25.000Z"
+        "publishedAt": "2026-12-29T14:59:51.000Z"
       },
       {
-        "title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. - Barron's",
-        "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-        "source": "Barron's",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-28T16:37:00.000Z"
-      },
-      {
-        "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-        "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+        "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
         "source": "Yahoo Finance",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-28T19:56:05.000Z"
+        "publishedAt": "2026-12-29T15:05:55.000Z"
+      },
+      {
+        "title": "If Meta Wins Enterprise Agents, It’s “Bigger Than SAP, Salesforce, ServiceNow” Combined, per Jason Lemkin. Salesforce Holders Should Worry - Yahoo Finance",
+        "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTFtbW1taXRJNjgwdmlqSFpjbTRFaU92MHlVRnlYMG5GRDJQdDI3QjlBRXVaYlBHWF9wRDJrRDBFMkJvMHItaFBsWmN6Y0t0MHEwYm1hdTdIX1FVNEYwRmFWRjlyckZzQTZKd01JR0hjSl90cGp0N3BCOG05LXZSNjZIbFFlcEVoN2R4ZVVvSE1ySFVGRXFYVGlSZm5WcXM?oc=5",
+        "source": "Yahoo Finance",
+        "confidence": "Χαμηλή",
+        "publishedAt": "2026-12-29T13:50:45.000Z"
       }
     ],
-    "asOf": 1798496159
+    "asOf": 1798558801
   },
   "moves": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "change": -0.1609488987246554,
-      "price": 7418.97,
-      "intradayMove": -0.1609488987246554,
-      "movement": "S&P 500: πτωτική μεταβολή 0.16% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -0.17374379462378642,
+      "price": 7406.08,
+      "intradayMove": -0.17374379462378642,
+      "movement": "S&P 500: πτωτική μεταβολή 0.17% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "publishedAt": "2026-12-28T21:58:25.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "company",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-          "publishedAt": "2026-12-28T16:37:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-              "domain": "barrons.com"
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
             }
           ],
-          "importance": 60,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "importance": 75,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
-          "directMatch": false
+          "directMatch": true
         },
         {
-          "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-          "publishedAt": "2026-12-28T19:56:05.000Z",
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
-          "category": "technology",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 59,
-          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "importance": 71,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T06:55:14.448Z"
+      "updatedAt": "2026-12-29T15:40:04.582Z"
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "change": -0.38321128035526225,
-      "price": 25090.63,
-      "intradayMove": -0.38321128035526225,
-      "movement": "NASDAQ Composite: πτωτική μεταβολή 0.38% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -0.04044537741778922,
+      "price": 25080.482,
+      "intradayMove": -0.04044537741778922,
+      "movement": "NASDAQ Composite: πτωτική μεταβολή 0.04% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "publishedAt": "2026-12-28T21:58:25.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "company",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-          "publishedAt": "2026-12-28T16:37:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-              "domain": "barrons.com"
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
             }
           ],
-          "importance": 60,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "importance": 75,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-          "publishedAt": "2026-12-28T19:56:05.000Z",
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
-          "category": "technology",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 59,
-          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
+          "importance": 71,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T06:55:14.448Z"
+      "updatedAt": "2026-12-29T15:40:04.582Z"
     },
     {
       "symbol": "^NDX",
       "name": "NASDAQ 100",
-      "change": -0.281668242183339,
-      "price": 27924.635,
-      "intradayMove": -0.281668242183339,
-      "movement": "NASDAQ 100: πτωτική μεταβολή 0.28% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": 0.02547929453689046,
+      "price": 27931.75,
+      "intradayMove": 0.02547929453689046,
+      "movement": "NASDAQ 100: ανοδική μεταβολή 0.03% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "publishedAt": "2026-12-28T21:58:25.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "company",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 70,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-          "publishedAt": "2026-12-28T16:37:00.000Z",
-          "domain": "barrons.com",
-          "source": "Barron's",
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Barron's",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5",
-              "domain": "barrons.com"
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
             }
           ],
-          "importance": 60,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
+          "importance": 75,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-          "publishedAt": "2026-12-28T19:56:05.000Z",
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
-          "category": "technology",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 59,
-          "whyItMatters": "Αφορά ζήτηση, προσφορά ή επενδύσεις σε τεχνολογικές υποδομές. Για να φανεί η επίδραση στις εταιρείες, χρειάζεται επιβεβαίωση από παραγγελίες, guidance και δαπάνες πελατών.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2026-12-29T06:55:14.448Z"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "change": -1.9541573490546855,
-      "price": 385.83,
-      "intradayMove": -1.9541573490546855,
-      "movement": "Tesla: πτωτική μεταβολή 1.95% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα. Η μεταβολή είναι 1.79 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
-      "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "It’s Time for Lawmakers to Reclaim Their Power Over Tariffs - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1Fua0VmRHVLQXlHX09rNDJaZG5uOGtqSi1FU0ZjTHU5RHRxN0JwQ0x4dk1NWXRYa2xxWGJxSVhoczBvbC00MU1md3hMZHQ1dGZNMktiUDB2MjN0TlNVNkJKTzhkLWpYSGhfMm5WVjVkN1JEWFMzeG5DOFNyMUZDamI4VXVzRDh2NGU3RXdoMVJnVlF6WVZaRDVuem9UUWd2ZGJHa3YwMnJRcXBjSjVKZ1NDRVlLUGNFOGdiLW1UMU95UQ?oc=5",
-          "publishedAt": "2026-12-28T11:00:17.000Z",
-          "domain": "bloomberg.com",
-          "source": "Bloomberg.com",
-          "description": "",
-          "category": "politics",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Bloomberg.com",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1Fua0VmRHVLQXlHX09rNDJaZG5uOGtqSi1FU0ZjTHU5RHRxN0JwQ0x4dk1NWXRYa2xxWGJxSVhoczBvbC00MU1md3hMZHQ1dGZNMktiUDB2MjN0TlNVNkJKTzhkLWpYSGhfMm5WVjVkN1JEWFMzeG5DOFNyMUZDamI4VXVzRDh2NGU3RXdoMVJnVlF6WVZaRDVuem9UUWd2ZGJHa3YwMnJRcXBjSjVKZ1NDRVlLUGNFOGdiLW1UMU95UQ?oc=5",
-              "domain": "bloomberg.com"
-            }
-          ],
-          "importance": 57,
-          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "Fed meeting minutes to shape 2027 stock market outlook - Finance & Commerce",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-          "publishedAt": "2026-12-29T00:44:06.000Z",
-          "domain": "finance-commerce.com",
-          "source": "Finance & Commerce",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Finance & Commerce",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-              "domain": "finance-commerce.com"
-            }
-          ],
-          "importance": 55,
+          "importance": 71,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Nearly Round-the-Clock US Stock Trading: What 23/5 Market Access Could Mean for Liquidity, Pricing and Retail Investors - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-          "publishedAt": "2026-12-28T12:01:28.000Z",
-          "domain": "uk.finance.yahoo.com",
-          "source": "Yahoo Finance UK",
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
-          "category": "company",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-              "domain": "uk.finance.yahoo.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 50,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T06:55:14.449Z"
+      "updatedAt": "2026-12-29T15:40:04.582Z"
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "change": 1.4457015762498835,
+      "price": 209.81,
+      "intradayMove": 1.4457015762498835,
+      "movement": "Palantir: ανοδική μεταβολή 1.45% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.42 ποσοστιαίες μονάδες καλύτερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "confidence": "Χαμηλή",
+      "articles": [
+        {
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
+            }
+          ],
+          "importance": 75,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 71,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        }
+      ],
+      "updatedAt": "2026-12-29T15:40:04.583Z"
     },
     {
       "symbol": "ORCL",
       "name": "Oracle",
-      "change": -1.9410196601133058,
-      "price": 117.71,
-      "intradayMove": -1.9410196601133058,
-      "movement": "Oracle: πτωτική μεταβολή 1.94% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.66 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "change": -1.010959136861777,
+      "price": 116.52,
+      "intradayMove": -1.010959136861777,
+      "movement": "Oracle: πτωτική μεταβολή 1.01% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.04 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Fed meeting minutes to shape 2027 stock market outlook - Finance & Commerce",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-          "publishedAt": "2026-12-29T00:44:06.000Z",
-          "domain": "finance-commerce.com",
-          "source": "Finance & Commerce",
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Finance & Commerce",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-              "domain": "finance-commerce.com"
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
             }
           ],
-          "importance": 55,
+          "importance": 75,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Nearly Round-the-Clock US Stock Trading: What 23/5 Market Access Could Mean for Liquidity, Pricing and Retail Investors - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-          "publishedAt": "2026-12-28T12:01:28.000Z",
-          "domain": "uk.finance.yahoo.com",
-          "source": "Yahoo Finance UK",
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
-          "category": "company",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-              "domain": "uk.finance.yahoo.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 50,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 71,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T06:55:14.449Z"
+      "updatedAt": "2026-12-29T15:40:04.583Z"
     },
     {
-      "symbol": "NFLX",
-      "name": "Netflix",
-      "change": -1.5093764293337537,
-      "price": 64.6,
-      "intradayMove": -1.5093764293337537,
-      "movement": "Netflix: πτωτική μεταβολή 1.51% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.35 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "change": -0.93052109181143,
+      "price": 287.46,
+      "intradayMove": -0.93052109181143,
+      "movement": "Alphabet: πτωτική μεταβολή 0.93% έναντι του προηγούμενου κλεισίματος.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Fed meeting minutes to shape 2027 stock market outlook - Finance & Commerce",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-          "publishedAt": "2026-12-29T00:44:06.000Z",
-          "domain": "finance-commerce.com",
-          "source": "Finance & Commerce",
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+          "publishedAt": "2026-12-29T14:59:51.000Z",
+          "domain": "cnbctv18.com",
+          "source": "CNBC TV18",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Finance & Commerce",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlVPak5wZVd5Q3NydDltRV9NMjhNaklIMW1oZUtkdFU1Q0JaYVZra21FLWZULWZwOFRDaHNwa3NPMU9PdTRZd09DZVVYb2RTVnpZRWJPQkpadVJkcEczY1A1SURseEp3NTV6dXA1a0k1N2RMOHAzR1I2aVhwOHp1X2s0VHRGY2txcVF6WlZlMmg4djNXNXNz?oc=5",
-              "domain": "finance-commerce.com"
+              "name": "CNBC TV18",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+              "domain": "cnbctv18.com"
             }
           ],
-          "importance": 55,
+          "importance": 75,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Nearly Round-the-Clock US Stock Trading: What 23/5 Market Access Could Mean for Liquidity, Pricing and Retail Investors - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-          "publishedAt": "2026-12-28T12:01:28.000Z",
-          "domain": "uk.finance.yahoo.com",
-          "source": "Yahoo Finance UK",
+          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
-          "category": "company",
+          "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1ocWJyUGVRYjZWZ195OVdDZ3pYaDJTMUl2VUtTQ0w1UWhYWVpxUDBCWUlLQkZINEkyTm9GcWNJUVNOQ2lEelYzRVN4eVFybVU1M0Zhdm9ILUJ3Q1VWV2hFUjNkdGtHdXdNWVFGU3BsYXZWemtaZGNIdG82cmoxelFn?oc=5",
-              "domain": "uk.finance.yahoo.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 50,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 71,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+          "publishedAt": "2026-12-29T13:06:50.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXNOcmFEOC1mdk0wUjFhekpJek0yb0R6UWRQaURFVy11a2RrWThiSmtwTlctNnJ4cVlvNjNxRktLQWNVdXotRl9GcE12T3FlVVhiWUMtNTJWdVQ5WmhtcVE1OElCWkxNaHlTRFdTN29FbFRmMHpmcEMwbWwxUVRvbG53aU1nLUFBRldhbm5YOU5namc3M1ZremRlN2Y?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 69,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T06:55:14.449Z"
+      "updatedAt": "2026-12-29T15:40:04.583Z"
     }
   ]
 }
