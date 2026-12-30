@@ -2,7 +2,7 @@
   "mode": "live",
   "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2026-12-29T21:56:09.677Z",
+  "updatedAt": "2026-12-30T02:32:28.692Z",
   "quotes": {
     "^GSPC": {
       "price": 7393.4,
@@ -14,14 +14,14 @@
     "^IXIC": {
       "price": 24936.332,
       "change": -0.6149626374467381,
-      "time": 1798581366,
+      "time": 1798582559,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
     "^NDX": {
       "price": 27755.77,
       "change": -0.6047169461659856,
-      "time": 1798581367,
+      "time": 1798582559,
       "currency": "USD",
       "marketState": "UNKNOWN"
     },
@@ -185,14 +185,14 @@
         "name": "NASDAQ Composite",
         "change": -0.6149626374467381,
         "price": 24936.332,
-        "time": 1798581366
+        "time": 1798582559
       },
       {
         "symbol": "^NDX",
         "name": "NASDAQ 100",
         "change": -0.6047169461659856,
         "price": 27755.77,
-        "time": 1798581367
+        "time": 1798582559
       }
     ],
     "leaders": [
@@ -237,31 +237,31 @@
     ],
     "strongestNews": [
       {
-        "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market - BNN Bloomberg",
-        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-        "source": "BNN Bloomberg",
+        "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+        "source": "Yahoo Finance",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-29T19:28:21.000Z"
+        "publishedAt": "2026-12-29T23:40:08.000Z"
       },
       {
-        "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market - BNN Bloomberg",
-        "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-        "source": "BNN Bloomberg",
+        "title": "Profit Taking Likely For Singapore Stock Market - Nasdaq",
+        "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+        "source": "Nasdaq",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-29T15:25:52.000Z"
+        "publishedAt": "2026-12-30T00:34:00.000Z"
       },
       {
-        "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others - Yahoo Tech",
-        "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5",
-        "source": "Yahoo Tech",
+        "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+        "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+        "source": "Yahoo Finance",
         "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-29T19:16:20.000Z"
+        "publishedAt": "2026-12-30T02:07:00.000Z"
       }
     ],
-    "asOf": 1798581367
+    "asOf": 1798582559
   },
   "moves": [
     {
@@ -290,55 +290,60 @@
               "domain": "cnbctv18.com"
             }
           ],
-          "importance": 68,
+          "importance": 63,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": true
         },
         {
-          "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-          "publishedAt": "2026-12-29T19:28:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
           "importance": 77,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-          "publishedAt": "2026-12-29T15:25:52.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Profit Taking Likely For Singapore Stock Market - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+          "publishedAt": "2026-12-30T00:34:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+              "domain": "nasdaq.com"
             }
           ],
-          "importance": 73,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 74,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.676Z"
+      "updatedAt": "2026-12-30T02:32:28.691Z"
     },
     {
       "symbol": "^IXIC",
@@ -347,74 +352,79 @@
       "price": 24936.332,
       "intradayMove": -0.6149626374467381,
       "movement": "NASDAQ Composite: πτωτική μεταβολή 0.61% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-          "publishedAt": "2026-12-29T19:28:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
           "importance": 77,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-          "publishedAt": "2026-12-29T15:25:52.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Profit Taking Likely For Singapore Stock Market - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+          "publishedAt": "2026-12-30T00:34:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+              "domain": "nasdaq.com"
             }
           ],
-          "importance": 73,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 74,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-          "publishedAt": "2026-12-29T14:59:51.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "publishedAt": "2026-12-30T02:07:00.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-              "domain": "cnbctv18.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 68,
+          "importance": 72,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.676Z"
+      "updatedAt": "2026-12-30T02:32:28.691Z"
     },
     {
       "symbol": "^NDX",
@@ -423,74 +433,79 @@
       "price": 27755.77,
       "intradayMove": -0.6047169461659856,
       "movement": "NASDAQ 100: πτωτική μεταβολή 0.60% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-          "publishedAt": "2026-12-29T19:28:21.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
           "importance": 77,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-          "publishedAt": "2026-12-29T15:25:52.000Z",
-          "domain": "bnnbloomberg.ca",
-          "source": "BNN Bloomberg",
+          "title": "Profit Taking Likely For Singapore Stock Market - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+          "publishedAt": "2026-12-30T00:34:00.000Z",
+          "domain": "nasdaq.com",
+          "source": "Nasdaq",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "BNN Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzkyLTNLSl9HVGszUGlMWDMtb0dPaUpiNXNXTXpSeDdFbXI5eU1iWUQ4UnpienJIVnFDd2k1LWYycHFXWk1mSld1NHhfdlA4RUxhcHdXN2lod3Fzc1pIaTRaMjJWcWU3VURNZ3dKZU1YU0JrWU5mZDFhbHZJS281U0FRRENnX1FvZTJ5cUdxcXE1dmpsVTNYUzFwNEJNbXJVa1RPeEZGaG5DZjBWSDQySk04c09PS0dYRy1QemZlOGhoRXAwMlVIY0gtT2xadjA?oc=5",
-              "domain": "bnnbloomberg.ca"
+              "name": "Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzYtOGRjU0pDeE9tZ3c3Y0M3UWl0ejB1MEVOQkItUFZ1LXhfVWxjRE5yaVBBT0p5eDE1WVh6UmxZSm5jdnhxaXhVU2Jvd1AtSDZqRTRYZWRZT1k2SjA4aTFlenVIRE5YTVlhSVNWdV9pVGNoalRzV2pWYmViOHB1cg?oc=5",
+              "domain": "nasdaq.com"
             }
           ],
-          "importance": 73,
-          "whyItMatters": "Η είδηση δείχνει ότι η τεχνολογία πιέζει ή στηρίζει την ευρύτερη αγορά, αλλά δεν κατονομάζει από μόνη της τον καταλύτη. Για εξήγηση χρειάζεται σύγκριση με αποδόσεις ομολόγων, εταιρικά αποτελέσματα και δαπάνες για AI.",
+          "importance": 74,
+          "whyItMatters": "Τα αποτελέσματα και κυρίως η μελλοντική καθοδήγηση επηρεάζουν τις προσδοκίες για ταμειακές ροές. Χρειάζεται σύγκριση με τις προσδοκίες της αγοράς και το προηγούμενο outlook.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-          "publishedAt": "2026-12-29T14:59:51.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "publishedAt": "2026-12-30T02:07:00.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
           "corroborations": 1,
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-              "domain": "cnbctv18.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+              "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 68,
+          "importance": 72,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.676Z"
+      "updatedAt": "2026-12-30T02:32:28.691Z"
     },
     {
       "symbol": "NFLX",
@@ -503,51 +518,35 @@
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-          "publishedAt": "2026-12-29T14:59:51.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-              "domain": "cnbctv18.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
-          "importance": 68,
+          "importance": 77,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-          "publishedAt": "2026-12-29T14:05:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
-          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "publishedAt": "2026-12-30T02:07:00.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
@@ -556,17 +555,38 @@
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 64,
+          "importance": 72,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Nudge Higher On Persistent US Inflation Watch - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+          "publishedAt": "2026-12-29T21:08:41.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 66,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.676Z"
+      "updatedAt": "2026-12-30T02:32:28.692Z"
     },
     {
       "symbol": "ORCL",
@@ -579,51 +599,35 @@
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-          "publishedAt": "2026-12-29T14:59:51.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-              "domain": "cnbctv18.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
-          "importance": 68,
+          "importance": 77,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-          "publishedAt": "2026-12-29T14:05:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
-          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "publishedAt": "2026-12-30T02:07:00.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
@@ -632,17 +636,38 @@
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 64,
+          "importance": 72,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Nudge Higher On Persistent US Inflation Watch - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+          "publishedAt": "2026-12-29T21:08:41.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 66,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.677Z"
+      "updatedAt": "2026-12-30T02:32:28.692Z"
     },
     {
       "symbol": "GOOGL",
@@ -655,51 +680,35 @@
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5% - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-          "publishedAt": "2026-12-29T14:59:51.000Z",
-          "domain": "cnbctv18.com",
-          "source": "CNBC TV18",
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+          "publishedAt": "2026-12-29T23:40:08.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
           "description": "",
           "category": "macro",
-          "corroborations": 1,
+          "corroborations": 2,
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
-              "domain": "cnbctv18.com"
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+              "domain": "fool.com"
             }
           ],
-          "importance": 68,
+          "importance": 77,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         },
         {
-          "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-          "publishedAt": "2026-12-29T14:05:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 67,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
-          "publishedAt": "2026-12-29T15:05:55.000Z",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "publishedAt": "2026-12-30T02:07:00.000Z",
           "domain": "finance.yahoo.com",
           "source": "Yahoo Finance",
           "description": "",
@@ -708,17 +717,38 @@
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
               "domain": "finance.yahoo.com"
             }
           ],
-          "importance": 64,
+          "importance": 72,
+          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Nudge Higher On Persistent US Inflation Watch - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+          "publishedAt": "2026-12-29T21:08:41.000Z",
+          "domain": "finance.yahoo.com",
+          "source": "Yahoo Finance",
+          "description": "",
+          "category": "macro",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+              "domain": "finance.yahoo.com"
+            }
+          ],
+          "importance": 66,
           "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2026-12-29T21:56:09.677Z"
+      "updatedAt": "2026-12-30T02:32:28.692Z"
     }
   ]
 }
