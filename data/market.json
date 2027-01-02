@@ -2,7 +2,7 @@
   "mode": "live",
   "marketState": "CLOSED",
   "provider": "Yahoo Finance chart endpoint",
-  "updatedAt": "2027-01-01T21:47:03.351Z",
+  "updatedAt": "2027-01-02T02:17:02.357Z",
   "quotes": {
     "^GSPC": {
       "price": 7265.61,
@@ -237,10 +237,10 @@
     ],
     "strongestNews": [
       {
-        "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+        "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
         "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
         "confidence": "Χαμηλή",
         "publishedAt": "2027-01-01T16:30:07.000Z"
       },
@@ -251,14 +251,6 @@
         "source": "BBC",
         "confidence": "Χαμηλή",
         "publishedAt": "2027-01-01T04:10:27.000Z"
-      },
-      {
-        "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-        "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-        "source": "Reuters",
-        "confidence": "Χαμηλή",
-        "publishedAt": "2026-12-31T23:47:38.000Z"
       }
     ],
     "asOf": 1798755359
@@ -271,74 +263,53 @@
       "price": 7265.61,
       "intradayMove": -0.8979136431587782,
       "movement": "S&P 500: πτωτική μεταβολή 0.90% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: υπάρχει δημοσίευμα που αναφέρει άμεσα την εταιρεία ή τον δείκτη. Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-          "publishedAt": "2026-12-31T23:47:38.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 55,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
-          "confidence": "Χαμηλή",
-          "directMatch": true
-        },
-        {
-          "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
-          "publishedAt": "2026-12-31T21:49:00.000Z",
-          "domain": "nasdaq.com",
-          "source": "Nasdaq",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
-              "domain": "nasdaq.com"
-            }
-          ],
-          "importance": 48,
-          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": true
-        },
-        {
-          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
           "publishedAt": "2027-01-01T16:30:07.000Z",
           "domain": "bloomberg.com",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "politics",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Bloomberg",
+              "name": "Bloomberg.com",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
               "domain": "bloomberg.com"
             }
           ],
-          "importance": 74,
+          "importance": 69,
+          "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
+          "confidence": "Χαμηλή",
+          "directMatch": false
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+          "publishedAt": "2027-01-01T04:10:27.000Z",
+          "domain": "bbc.com",
+          "source": "BBC",
+          "description": "",
+          "category": "politics",
+          "corroborations": 1,
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+              "domain": "bbc.com"
+            }
+          ],
+          "importance": 51,
           "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2027-01-01T21:47:03.350Z"
+      "updatedAt": "2027-01-02T02:17:02.356Z"
     },
     {
       "symbol": "^IXIC",
@@ -351,22 +322,22 @@
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
           "publishedAt": "2027-01-01T16:30:07.000Z",
           "domain": "bloomberg.com",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "politics",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Bloomberg",
+              "name": "Bloomberg.com",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
               "domain": "bloomberg.com"
             }
           ],
-          "importance": 74,
+          "importance": 69,
           "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -387,34 +358,13 @@
               "domain": "bbc.com"
             }
           ],
-          "importance": 56,
+          "importance": 51,
           "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-          "publishedAt": "2026-12-31T23:47:38.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 55,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2027-01-01T21:47:03.350Z"
+      "updatedAt": "2027-01-02T02:17:02.356Z"
     },
     {
       "symbol": "^NDX",
@@ -427,22 +377,22 @@
       "confidence": "Χαμηλή",
       "articles": [
         {
-          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+          "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
           "publishedAt": "2027-01-01T16:30:07.000Z",
           "domain": "bloomberg.com",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "description": "",
           "category": "politics",
           "corroborations": 1,
           "sources": [
             {
-              "name": "Bloomberg",
+              "name": "Bloomberg.com",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
               "domain": "bloomberg.com"
             }
           ],
-          "importance": 74,
+          "importance": 69,
           "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
           "confidence": "Χαμηλή",
           "directMatch": false
@@ -463,34 +413,13 @@
               "domain": "bbc.com"
             }
           ],
-          "importance": 56,
+          "importance": 51,
           "whyItMatters": "Μπορεί να αλλάξει κόστος εισαγωγών, πρόσβαση σε αγορές και αλυσίδες εφοδιασμού. Η πραγματική επίδραση εξαρτάται από το τελικό μέτρο, τις εξαιρέσεις και τυχόν αντίμετρα.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        },
-        {
-          "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-          "publishedAt": "2026-12-31T23:47:38.000Z",
-          "domain": "reuters.com",
-          "source": "Reuters",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-              "domain": "reuters.com"
-            }
-          ],
-          "importance": 55,
-          "whyItMatters": "Το δημοσίευμα καταγράφει κίνηση ή σχετική επίδοση αγοράς, όχι κατ’ ανάγκη τον καταλύτη της. Χρειάζεται διασταύρωση με επιτόκια, εταιρικές ανακοινώσεις και ταυτόχρονες ειδήσεις πριν αποδοθεί αιτία.",
           "confidence": "Χαμηλή",
           "directMatch": false
         }
       ],
-      "updatedAt": "2027-01-01T21:47:03.351Z"
+      "updatedAt": "2027-01-02T02:17:02.356Z"
     },
     {
       "symbol": "ORCL",
@@ -499,32 +428,10 @@
       "price": 111.04,
       "intradayMove": -2.098395344736374,
       "movement": "Oracle: πτωτική μεταβολή 2.10% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.04 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.04 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-          "publishedAt": "2026-12-31T22:44:00.000Z",
-          "domain": "apnews.com",
-          "source": "AP News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "AP News",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-              "domain": "apnews.com"
-            }
-          ],
-          "importance": 53,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2027-01-01T21:47:03.351Z"
+      "articles": [],
+      "updatedAt": "2027-01-02T02:17:02.356Z"
     },
     {
       "symbol": "V",
@@ -533,32 +440,10 @@
       "price": 434.24,
       "intradayMove": -2.0017602852564838,
       "movement": "Visa: πτωτική μεταβολή 2.00% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή είναι 1.10 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή είναι 1.10 ποσοστιαίες μονάδες χειρότερη από τον ευρύτερο δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-          "publishedAt": "2026-12-31T22:44:00.000Z",
-          "domain": "apnews.com",
-          "source": "AP News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "AP News",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-              "domain": "apnews.com"
-            }
-          ],
-          "importance": 53,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2027-01-01T21:47:03.351Z"
+      "articles": [],
+      "updatedAt": "2027-01-02T02:17:02.357Z"
     },
     {
       "symbol": "AVGO",
@@ -567,32 +452,10 @@
       "price": 386.85,
       "intradayMove": -1.7374076049683698,
       "movement": "Broadcom: πτωτική μεταβολή 1.74% έναντι του προηγούμενου κλεισίματος.",
-      "interpretation": "Πιθανό πλαίσιο: οι διαθέσιμες ειδήσεις αφορούν ευρύτερα τον σχετικό κλάδο ή τη μακροοικονομία. Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Η είδηση είναι πιθανός παράγοντας προς έλεγχο, όχι αποδεδειγμένη αιτία.",
+      "interpretation": "Δεν βρέθηκε πρόσφατη, αξιόπιστη είδηση που να συνδέεται άμεσα με αυτή τη μεταβολή. Η μεταβολή κινείται κοντά στον δείκτη αναφοράς. Προς το παρόν η ασφαλέστερη ανάγνωση είναι σύγκριση με την ευρύτερη αγορά· δεν αποδίδουμε την κίνηση σε συγκεκριμένο γεγονός χωρίς τεκμήριο.",
       "confidence": "Χαμηλή",
-      "articles": [
-        {
-          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-          "publishedAt": "2026-12-31T22:44:00.000Z",
-          "domain": "apnews.com",
-          "source": "AP News",
-          "description": "",
-          "category": "macro",
-          "corroborations": 1,
-          "sources": [
-            {
-              "name": "AP News",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-              "domain": "apnews.com"
-            }
-          ],
-          "importance": 53,
-          "whyItMatters": "Μεταβάλλει τις προσδοκίες για επιτόκια, αποδόσεις ομολόγων και κόστος δανεισμού. Για τις μετοχές μετρά αν τα στοιχεία αλλάζουν την πορεία που αναμένει η αγορά από τη Fed.",
-          "confidence": "Χαμηλή",
-          "directMatch": false
-        }
-      ],
-      "updatedAt": "2027-01-01T21:47:03.351Z"
+      "articles": [],
+      "updatedAt": "2027-01-02T02:17:02.357Z"
     }
   ]
 }
